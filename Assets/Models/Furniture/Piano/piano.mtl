@@ -1,0 +1,24 @@
+# Blender 4.1.1 MTL File: 'None'
+# www.blender.org
+
+newmtl Material
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd 1688579407_bogatyr-club-p-noti-tekstura-foni-instagram-30.jpg
+
+newmtl norm
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Новая папка/norm_Base_color.png
+map_Ns Новая папка/norm_Roughness.png
+map_refl Новая папка/norm_Metallic.png
+map_Bump -bm 1.000000 Новая папка/norm_Normal_OpenGL.png
