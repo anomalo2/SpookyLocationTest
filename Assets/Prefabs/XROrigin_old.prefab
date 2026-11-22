@@ -881,6 +881,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 4294967295
   m_PhysicsTriggerInteraction: 1
+  m_SnapVolumeInteraction: 0
   m_UIDocumentTriggerInteraction: 1
   m_RequirePokeFilter: 1
   m_EnableUIInteraction: 1
@@ -3383,6 +3384,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 4294967295
   m_PhysicsTriggerInteraction: 1
+  m_SnapVolumeInteraction: 0
   m_UIDocumentTriggerInteraction: 1
   m_RequirePokeFilter: 1
   m_EnableUIInteraction: 1
@@ -4365,7 +4367,7 @@ MonoBehaviour:
   m_XRHandTrackingEvents: {fileID: 0}
   m_RayInteractor: {fileID: 0}
   m_NearFarInteractor: {fileID: 0}
-  m_TargetRotation: {fileID: 2479850230912813382}
+  m_TargetForward: {fileID: 2479850230912813382}
   m_RotationSmoothingSpeed: 12
 --- !u!114 &6380990830845530850
 MonoBehaviour:
@@ -7369,7 +7371,7 @@ MonoBehaviour:
   m_XRHandTrackingEvents: {fileID: 0}
   m_RayInteractor: {fileID: 0}
   m_NearFarInteractor: {fileID: 0}
-  m_TargetRotation: {fileID: 2422110982380668562}
+  m_TargetForward: {fileID: 2422110982380668562}
   m_RotationSmoothingSpeed: 12
 --- !u!114 &4027881025662655001
 MonoBehaviour:
@@ -8022,6 +8024,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 4294967295
   m_PhysicsTriggerInteraction: 1
+  m_SnapVolumeInteraction: 0
   m_UIDocumentTriggerInteraction: 1
   m_RequirePokeFilter: 1
   m_EnableUIInteraction: 1
@@ -9976,7 +9979,7 @@ GameObject:
   - component: {fileID: 1686955450246469710}
   - component: {fileID: 3459843721863553637}
   m_Layer: 2
-  m_Name: XROrigin
+  m_Name: XROrigin_old
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11560,6 +11563,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 4294967295
   m_PhysicsTriggerInteraction: 1
+  m_SnapVolumeInteraction: 0
   m_UIDocumentTriggerInteraction: 1
   m_RequirePokeFilter: 1
   m_EnableUIInteraction: 1
