@@ -42,28 +42,40 @@ Material:
         m_Texture: {fileID: 8600000, guid: 03a15ac1ef22a7a98805d66d1e340cbd, type: 2}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _HeightMap:
+        m_Texture: {fileID: 8600000, guid: 6bf53b69e81b0370a8d374624d91be9a, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
     - _Alpha: 0.51
-    - _AmbientStrength: 1.41
+    - _AmbientStrength: 1
     - _DstBlend: 0
     - _DstBlendAlpha: 0
-    - _EdgeDiffuse: 0.103
-    - _EdgeSpecular: 0.5
+    - _EdgeDiffuse: 0.328
+    - _EdgeDistanceAttenuation: 0.249
+    - _EdgeRim: 0.418
+    - _EdgeRimOffset: 0.167
+    - _EdgeShadowAttenuation: 0.275
+    - _EdgeSpecular: 0.158
+    - _EdgeSpecularOffset: 0.208
     - _EmissionStrength: -2.78
     - _EmissiveStrength: 1
-    - _HeightMapStrength: 0.73
+    - _HeightMapStrength: 0.58
     - _NoSelfShadow: 1
+    - _NormalMapStrength: 1
     - _Overlay1Strength: 1.21
-    - _RimStrength: 0.469
-    - _RimThreshold: 0.2
+    - _QueueControl: 1
+    - _RimStrength: 1
+    - _RimThreshold: 0.088
     - _ShadowNormalBias: 0.08
-    - _Smoothness: 0.466
+    - _Smoothness: 0.754
+    - _SpecularStrength: 1
     - _SrcBlend: 1
     - _Surface: 0
     - _UseTexture: 0
     - _ZWrite: 1
     m_Colors:
-    - _Color: {r: 0.33657676, g: 0.49398866, b: 0.84276724, a: 1}
+    - _Color: {r: 0.11144723, g: 0.17244843, b: 0.30817598, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
