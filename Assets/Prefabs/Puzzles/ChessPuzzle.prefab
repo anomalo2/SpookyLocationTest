@@ -13476,6 +13476,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6352011926800670680}
+  - component: {fileID: 1058551767958700769}
   m_Layer: 0
   m_Name: pm_marble_table
   m_TagString: Untagged
@@ -13499,6 +13500,27 @@ Transform:
   - {fileID: 1768717326416339615}
   m_Father: {fileID: 2371598297778560368}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &1058551767958700769
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6272509594464141955}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.6743518, y: 0.052902598, z: 0.72519976}
+  m_Center: {x: -0.010312398, y: 0.71450865, z: -0.032219872}
 --- !u!1 &6292140885042639155
 GameObject:
   m_ObjectHideFlags: 0
