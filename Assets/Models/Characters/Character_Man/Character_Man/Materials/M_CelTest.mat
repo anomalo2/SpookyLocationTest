@@ -21,7 +21,8 @@ Material:
     RenderType: Opaque
   disabledShaderPasses:
   - MOTIONVECTORS
-  m_LockedProperties: _AlphaClipThreshold _EdgeDistanceAttenuation _EdgeRim _EdgeRimOffset _EdgeShadowAttenuation _EdgeSpecular _EdgeSpecularOffset _RimThreshold _ShadowNormalBias _ShadowViewBias
+  m_LockedProperties: _AlphaClipThreshold _EdgeRim _EdgeRimOffset _EdgeSpecular _EdgeSpecularOffset
+    _RimThreshold _ShadowNormalBias _ShadowViewBias
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs: []
