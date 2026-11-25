@@ -1079,7 +1079,7 @@ MonoBehaviour:
   m_Name: WebGL
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.OpenXRSettings
   features:
-  - {fileID: -9050605748762077011}
+  - {fileID: 2668280803369453455}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0
