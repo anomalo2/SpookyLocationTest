@@ -505,6 +505,14 @@ PrefabInstance:
       propertyPath: m_ThrowOnDetach
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8140172124743288157, guid: 6e783a589891ee1408b2d52fca52650a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8140172124743288157, guid: 6e783a589891ee1408b2d52fca52650a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.03
+      objectReference: {fileID: 0}
     - target: {fileID: 8356810868475764256, guid: 6e783a589891ee1408b2d52fca52650a, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.24496
