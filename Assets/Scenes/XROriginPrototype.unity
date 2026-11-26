@@ -2610,10 +2610,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ModelDisplacement
   xrOrigin: {fileID: 260751241}
   mainCam: {fileID: 260751286}
+  headBone: {fileID: 1253753654}
   followSpeed: 20
   rotationThreshold: 50
   rotationSpeed: 10
   rotationDeadZone: 5
+  rotateHead: 1
+  headFollowSpeed: 15
+  maxHeadYaw: 80
+  maxHeadPitch: 60
 --- !u!1 &1854304840
 GameObject:
   m_ObjectHideFlags: 0

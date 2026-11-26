@@ -1,6 +1,7 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class IKFootSolver : MonoBehaviour
 {
@@ -22,11 +23,21 @@ public class IKFootSolver : MonoBehaviour
 
     public float rayStartYOffset = 0;
     public float rayLength = 1.5f;
-    
+
+    [Header("Footstep Events")]
+    // Inspector-assignable events (e.g. hook up an AudioSource.Play or a particle effect)
+    public UnityEvent onFootLift;
+    public UnityEvent onFootStep;
+
+    // Code-based subscription: passes the foot position, surface normal and the surface collider hit
+    public event System.Action<IKFootSolver, Vector3, Collider> FootLifted;
+    public event System.Action<IKFootSolver, Vector3, Collider> FootPlanted;
+
     float footSpacing;
     Vector3 oldPosition, currentPosition, newPosition;
     Vector3 oldNormal, currentNormal, newNormal;
     float lerp;
+    Collider lastGroundCollider;
 
     private void Start()
     {
@@ -36,8 +47,6 @@ public class IKFootSolver : MonoBehaviour
         lerp = 1;
     }
 
-    // Update is called once per frame
-
     void Update()
     {
         transform.position = currentPosition + Vector3.up * footYPosOffset;
@@ -46,19 +55,21 @@ public class IKFootSolver : MonoBehaviour
         Ray ray = new Ray(body.position + (body.right * footSpacing) + Vector3.up * rayStartYOffset, Vector3.down);
 
         Debug.DrawRay(body.position + (body.right * footSpacing) + Vector3.up * rayStartYOffset, Vector3.down);
-            
+
         if (Physics.Raycast(ray, out RaycastHit info, rayLength, terrainLayer.value))
         {
             if (Vector3.Distance(newPosition, info.point) > stepDistance && !otherFoot.IsMoving() && lerp >= 1)
             {
                 lerp = 0;
-                Vector3 direction = Vector3.ProjectOnPlane(info.point - currentPosition,Vector3.up).normalized;
+                lastGroundCollider = info.collider;
+
+                Vector3 direction = Vector3.ProjectOnPlane(info.point - currentPosition, Vector3.up).normalized;
 
                 float angle = Vector3.Angle(body.forward, body.InverseTransformDirection(direction));
 
                 isMovingForward = angle < 50 || angle > 130;
 
-                if(isMovingForward)
+                if (isMovingForward)
                 {
                     newPosition = info.point + direction * stepLength + footOffset;
                     newNormal = info.normal;
@@ -69,6 +80,9 @@ public class IKFootSolver : MonoBehaviour
                     newNormal = info.normal;
                 }
 
+                // Foot just left the ground
+                onFootLift?.Invoke();
+                FootLifted?.Invoke(this, oldPosition, lastGroundCollider);
             }
         }
 
@@ -80,6 +94,18 @@ public class IKFootSolver : MonoBehaviour
             currentPosition = tempPosition;
             currentNormal = Vector3.Lerp(oldNormal, newNormal, lerp);
             lerp += Time.deltaTime * speed;
+
+            // Step completed this frame: foot has landed
+            if (lerp >= 1)
+            {
+                lerp = 1;
+                currentPosition = newPosition;
+                oldPosition = newPosition;
+                oldNormal = newNormal;
+
+                onFootStep?.Invoke();
+                FootPlanted?.Invoke(this, newPosition, lastGroundCollider);
+            }
         }
         else
         {
@@ -90,18 +116,12 @@ public class IKFootSolver : MonoBehaviour
 
     private void OnDrawGizmos()
     {
-
         Gizmos.color = Color.red;
         Gizmos.DrawSphere(newPosition, 0.1f);
     }
-
-
 
     public bool IsMoving()
     {
         return lerp < 1;
     }
-
-
-
 }

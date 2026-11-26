@@ -4,20 +4,27 @@ public class ModelDisplacement : MonoBehaviour
 {
     [SerializeField] private Transform xrOrigin;
     [SerializeField] private Transform mainCam;
+    [SerializeField] private Transform headBone;
 
     private Vector3 initialCameraLocalPosition;
     private Vector3 initialCharacterLocalPosition;
+    private Quaternion headRotationOffset;
 
     [Header("Position")]
     [SerializeField] private float followSpeed = 10f;
 
-    [Header("Rotation")]
+    [Header("Body Rotation")]
     [SerializeField] private float rotationThreshold = 45f;
     [SerializeField] private float rotationSpeed = 5f;
     [SerializeField] private float rotationDeadZone = 5f;
 
-
-    // Much of this script found through resources online
+    [Header("Head Rotation")]
+    [SerializeField] private bool rotateHead = true;
+    [SerializeField] private float headFollowSpeed = 15f;
+    [Tooltip("Max head turn left/right relative to body (yaw).")]
+    [SerializeField] private float maxHeadYaw = 80f;
+    [Tooltip("Max head look up/down relative to body (pitch).")]
+    [SerializeField] private float maxHeadPitch = 60f;
 
     private void Start()
     {
@@ -25,27 +32,29 @@ public class ModelDisplacement : MonoBehaviour
             xrOrigin.InverseTransformPoint(mainCam.position);
 
         initialCharacterLocalPosition = transform.localPosition;
+
+        if (headBone != null)
+        {
+            // Offset between the camera's rotation and the head bone's rest rotation,
+            // so the head doesn't snap to the camera's axes (bone axes are rarely aligned).
+            headRotationOffset = Quaternion.Inverse(mainCam.rotation) * headBone.rotation;
+        }
     }
 
     private void LateUpdate()
     {
-        //update character on late update
         FollowPosition();
         FollowRotation();
+        FollowHead(); // after body rotation so the head is relative to the new body pose
     }
 
     private void FollowPosition()
     {
-        //copy x and zz
         Vector3 cameraLocalPosition =
             xrOrigin.InverseTransformPoint(mainCam.position);
 
-        Vector3 displacement =
-            cameraLocalPosition - initialCameraLocalPosition;
-
-        // lock y
+        Vector3 displacement = cameraLocalPosition - initialCameraLocalPosition;
         displacement.y = 0f;
-
 
         transform.localPosition = Vector3.Lerp(
             transform.localPosition,
@@ -68,22 +77,14 @@ public class ModelDisplacement : MonoBehaviour
         bodyForward.y = 0f;
         bodyForward.Normalize();
 
-        float angle = Vector3.SignedAngle(
-            bodyForward,
-            cameraForward,
-            Vector3.up
-        );
-
+        float angle = Vector3.SignedAngle(bodyForward, cameraForward, Vector3.up);
         float absAngle = Mathf.Abs(angle);
 
-        // Don't rotate while inside the dead zone.
         if (absAngle <= rotationThreshold + rotationDeadZone)
             return;
 
-        // Amount past the threshold.
         float excessAngle = absAngle - rotationThreshold;
 
-        // Convert the excess angle into a rotation speed.
         float rotationAmount =
             Mathf.Sign(angle) *
             excessAngle *
@@ -93,5 +94,29 @@ public class ModelDisplacement : MonoBehaviour
         transform.Rotate(0f, rotationAmount, 0f);
     }
 
+    private void FollowHead()
+    {
+        if (!rotateHead || headBone == null)
+            return;
 
+        // Where the head wants to be: camera rotation plus the bone's rest offset.
+        Quaternion targetWorld = mainCam.rotation * headRotationOffset;
+
+        // Work in the body's local space so we can clamp relative to the body.
+        Quaternion targetLocal = Quaternion.Inverse(transform.rotation) * targetWorld;
+
+        // Clamp yaw/pitch relative to the body.
+        Vector3 euler = targetLocal.eulerAngles;
+        euler.x = Mathf.Clamp(Mathf.DeltaAngle(0f, euler.x), -maxHeadPitch, maxHeadPitch);
+        euler.y = Mathf.Clamp(Mathf.DeltaAngle(0f, euler.y), -maxHeadYaw, maxHeadYaw);
+        // Leave z (roll) as-is so head tilt still works.
+
+        Quaternion clampedWorld = transform.rotation * Quaternion.Euler(euler);
+
+        headBone.rotation = Quaternion.Slerp(
+            headBone.rotation,
+            clampedWorld,
+            headFollowSpeed * Time.deltaTime
+        );
+    }
 }
