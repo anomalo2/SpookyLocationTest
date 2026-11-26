@@ -24,6 +24,15 @@ public class IKFootSolver : MonoBehaviour
     public float rayStartYOffset = 0;
     public float rayLength = 1.5f;
 
+
+    [Header("Step Filtering")]
+    [SerializeField] float minTimeBetweenSteps = 0.15f;   // cooldown per foot
+    [SerializeField] float minStepTravelForEvent = 0.05f; // ignore tiny steps for sound/events
+
+    Vector3 stepAnchor;      // ray hit point at the time the last step began
+    float lastStepTime = -10f;
+    Vector3 stepStartPos;
+
     [Header("Footstep Events")]
     // Inspector-assignable events (e.g. hook up an AudioSource.Play or a particle effect)
     public UnityEvent onFootLift;
@@ -45,6 +54,7 @@ public class IKFootSolver : MonoBehaviour
         currentPosition = newPosition = oldPosition = transform.position;
         currentNormal = newNormal = oldNormal = transform.up;
         lerp = 1;
+        stepAnchor = transform.position;
     }
 
     void Update()
@@ -58,29 +68,29 @@ public class IKFootSolver : MonoBehaviour
 
         if (Physics.Raycast(ray, out RaycastHit info, rayLength, terrainLayer.value))
         {
-            if (Vector3.Distance(newPosition, info.point) > stepDistance && !otherFoot.IsMoving() && lerp >= 1)
+            // Horizontal-only distance from where the body was at the last step
+            Vector3 flatDelta = Vector3.ProjectOnPlane(info.point - stepAnchor, Vector3.up);
+
+            if (flatDelta.magnitude > stepDistance
+                && !otherFoot.IsMoving()
+                && lerp >= 1
+                && Time.time - lastStepTime >= minTimeBetweenSteps)
             {
                 lerp = 0;
+                lastStepTime = Time.time;
+                stepAnchor = info.point;
+                stepStartPos = oldPosition;
                 lastGroundCollider = info.collider;
 
-                Vector3 direction = Vector3.ProjectOnPlane(info.point - currentPosition, Vector3.up).normalized;
+                Vector3 direction = flatDelta.normalized;
 
                 float angle = Vector3.Angle(body.forward, body.InverseTransformDirection(direction));
-
                 isMovingForward = angle < 50 || angle > 130;
 
-                if (isMovingForward)
-                {
-                    newPosition = info.point + direction * stepLength + footOffset;
-                    newNormal = info.normal;
-                }
-                else
-                {
-                    newPosition = info.point + direction * sideStepLength + footOffset;
-                    newNormal = info.normal;
-                }
+                float length = isMovingForward ? stepLength : sideStepLength;
+                newPosition = info.point + direction * length + footOffset;
+                newNormal = info.normal;
 
-                // Foot just left the ground
                 onFootLift?.Invoke();
                 FootLifted?.Invoke(this, oldPosition, lastGroundCollider);
             }
@@ -103,8 +113,12 @@ public class IKFootSolver : MonoBehaviour
                 oldPosition = newPosition;
                 oldNormal = newNormal;
 
-                onFootStep?.Invoke();
-                FootPlanted?.Invoke(this, newPosition, lastGroundCollider);
+                float traveled = Vector3.ProjectOnPlane(newPosition - stepStartPos, Vector3.up).magnitude;
+                if (traveled >= minStepTravelForEvent)
+                {
+                    onFootStep?.Invoke();
+                    FootPlanted?.Invoke(this, newPosition, lastGroundCollider);
+                }
             }
         }
         else

@@ -18,6 +18,18 @@ public class ModelDisplacement : MonoBehaviour
     [SerializeField] private float rotationSpeed = 5f;
     [SerializeField] private float rotationDeadZone = 5f;
 
+    [Header("Recentering")]
+    [SerializeField] private bool recenter = true;
+    [Tooltip("Seconds the head must be still before the body starts recentering.")]
+    [SerializeField] private float recenterDelay = 1.5f;
+    [Tooltip("Degrees per second the body turns back toward the head direction.")]
+    [SerializeField] private float recenterSpeed = 20f;
+    [Tooltip("Head turn speed (deg/sec) below which the head counts as 'still'.")]
+    [SerializeField] private float stillSpeedThreshold = 10f;
+
+    private float idleTimer;
+    private float lastCameraYaw;
+
     [Header("Head Rotation")]
     [SerializeField] private bool rotateHead = true;
     [SerializeField] private float headFollowSpeed = 15f;
@@ -39,6 +51,8 @@ public class ModelDisplacement : MonoBehaviour
             // so the head doesn't snap to the camera's axes (bone axes are rarely aligned).
             headRotationOffset = Quaternion.Inverse(mainCam.rotation) * headBone.rotation;
         }
+
+        lastCameraYaw = GetCameraYaw();
     }
 
     private void LateUpdate()
@@ -63,6 +77,12 @@ public class ModelDisplacement : MonoBehaviour
         );
     }
 
+    private float GetCameraYaw()
+    {
+        Vector3 f = mainCam.forward;
+        return Mathf.Atan2(f.x, f.z) * Mathf.Rad2Deg;
+    }
+
     private void FollowRotation()
     {
         Vector3 cameraForward = mainCam.forward;
@@ -80,18 +100,42 @@ public class ModelDisplacement : MonoBehaviour
         float angle = Vector3.SignedAngle(bodyForward, cameraForward, Vector3.up);
         float absAngle = Mathf.Abs(angle);
 
-        if (absAngle <= rotationThreshold + rotationDeadZone)
+        // How fast the head is turning right now.
+        float camYaw = GetCameraYaw();
+        float headYawSpeed = Mathf.Abs(Mathf.DeltaAngle(lastCameraYaw, camYaw)) / Mathf.Max(Time.deltaTime, 0.0001f);
+        lastCameraYaw = camYaw;
+
+        // Past the threshold: turn the body and reset the idle timer.
+        if (absAngle > rotationThreshold + rotationDeadZone)
+        {
+            idleTimer = 0f;
+
+            float excessAngle = absAngle - rotationThreshold;
+            float rotationAmount =
+                Mathf.Sign(angle) * excessAngle * rotationSpeed * Time.deltaTime;
+
+            transform.Rotate(0f, rotationAmount, 0f);
+            return;
+        }
+
+        if (!recenter)
             return;
 
-        float excessAngle = absAngle - rotationThreshold;
+        // Head is moving: not idle.
+        if (headYawSpeed > stillSpeedThreshold)
+        {
+            idleTimer = 0f;
+            return;
+        }
 
-        float rotationAmount =
-            Mathf.Sign(angle) *
-            excessAngle *
-            rotationSpeed *
-            Time.deltaTime;
+        idleTimer += Time.deltaTime;
 
-        transform.Rotate(0f, rotationAmount, 0f);
+        if (idleTimer < recenterDelay)
+            return;
+
+        // Slowly turn the body back toward the head direction.
+        float step = Mathf.MoveTowardsAngle(0f, angle, recenterSpeed * Time.deltaTime);
+        transform.Rotate(0f, step, 0f);
     }
 
     private void FollowHead()

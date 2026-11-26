@@ -81,6 +81,7 @@ Material:
     - _EdgeSpecularOffset: 0.272
     - _EmissiveStrength: 0.89
     - _HeightMapStrength: 0
+    - _NormalMapStrength: 1
     - _Overlay1Strength: 1
     - _Overlay2Strength: 1
     - _QueueControl: 0
@@ -88,6 +89,7 @@ Material:
     - _RimStrength: 0.148
     - _RimThreshold: 0.22
     - _Smoothness: 0
+    - _SpecularStrength: 1
     - _SrcBlend: 1
     - _SrcBlendAlpha: 1
     - _Surface: 0
