@@ -21,6 +21,7 @@ struct SurfaceVariables{
     float shininess;
     float rimThreshold;
     float rimStrength;
+    float specularStrength;
     EdgeConstants ec;
 };
 
@@ -40,7 +41,7 @@ float3 CalculateCelShading(Light l, SurfaceVariables s){
     float specular = saturate(dot(s.normal, h));
     specular = pow(specular, s.shininess);
     specular *= diffuse * s.smoothness;
-    specular = s.smoothness * smoothstep((1 - s.smoothness) * s.ec.specular + s.ec.specularOffset, s.ec.specular + s.ec.specularOffset, specular);
+    specular = s.specularStrength * s.smoothness * smoothstep((1 - s.smoothness) * s.ec.specular + s.ec.specularOffset, s.ec.specular + s.ec.specularOffset, specular);
 
 //rim
     float rim = 1 - dot(s.view, s.normal);
@@ -51,7 +52,7 @@ float3 CalculateCelShading(Light l, SurfaceVariables s){
 }
 #endif
 
-void LightingCelShaded_float(float Smoothness, float RimThreshold, float3 Position, float3 Normal, float3 View, float EdgeDiffuse, float EdgeSpecular, float EdgeSpecularOffset, float EdgeDistanceAttenuation, float EdgeShadowAttenuation, float EdgeRim, float EdgeRimOffset, float RimStrength, out float3 Color)
+void LightingCelShaded_float(float Smoothness, float RimThreshold, float3 Position, float3 Normal, float3 View, float EdgeDiffuse, float EdgeSpecular, float EdgeSpecularOffset, float EdgeDistanceAttenuation, float EdgeShadowAttenuation, float EdgeRim, float EdgeRimOffset, float RimStrength, float SpecularStrength, out float3 Color)
 {
     #if defined(SHADERGRAPH_PREVIEW)
         Color = float3(0.5, 0.5, 0.5);
@@ -65,6 +66,7 @@ void LightingCelShaded_float(float Smoothness, float RimThreshold, float3 Positi
         s.shininess = exp2(10 * Smoothness + 1);
         s.rimThreshold = RimThreshold;
         s.rimStrength = RimStrength;
+        s.specularStrength = SpecularStrength;
 
         //Initillize EdgeConstants
         EdgeConstants ec;
