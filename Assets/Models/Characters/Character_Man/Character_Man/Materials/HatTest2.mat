@@ -32,6 +32,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _AmbientStrength: 0.59
+    - _Cull: 0
     - _EdgeDiffuse: 0.125
     - _EdgeDistanceAttenuation: 0.246
     - _EdgeShadowAttenuation: 0.939
