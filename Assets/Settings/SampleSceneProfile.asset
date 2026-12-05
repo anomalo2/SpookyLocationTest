@@ -151,13 +151,13 @@ MonoBehaviour:
   active: 1
   type:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: 3
   intensity:
     m_OverrideState: 1
-    m_Value: 0.621
+    m_Value: 0.675
   response:
     m_OverrideState: 1
-    m_Value: 0.996
+    m_Value: 0.848
   texture:
     m_OverrideState: 0
     m_Value: {fileID: 0}

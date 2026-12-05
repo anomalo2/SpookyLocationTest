@@ -118,6 +118,7 @@ public class IKFootSolver : MonoBehaviour
                 {
                     onFootStep?.Invoke();
                     FootPlanted?.Invoke(this, newPosition, lastGroundCollider);
+                    Debug.Log("Foot Down");
                 }
             }
         }
