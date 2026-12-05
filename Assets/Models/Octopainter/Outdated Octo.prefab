@@ -2766,7 +2766,7 @@ GameObject:
   - component: {fileID: 2500839496641677768}
   - component: {fileID: 3966829106217321302}
   m_Layer: 0
-  m_Name: Octopainter Old
+  m_Name: Outdated Octo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
