@@ -71,7 +71,11 @@ public class MusicPuzzle : MonoBehaviour
 
     void Update()
     {
-        
+        if (solved == true) 
+        { 
+            Vector3 hidePos = new Vector3(staff.transform.localPosition.x, staff.transform.localPosition.y, 0.0f);
+            staff.transform.localPosition = Vector3.MoveTowards(transform.localPosition, hidePos, 0.05f * Time.deltaTime);
+        }
     }
     
     void SingNote(Pitch pitch)
