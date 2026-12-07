@@ -3,7 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public enum Colors { Red, Blue, Yellow, Black, Purple, Green, Orange };
+//public enum Colors { Red, Blue, Yellow, Black, Purple, Green, Orange };
 
 public class OctoPuzzle : MonoBehaviour
 {
