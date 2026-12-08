@@ -14,9 +14,12 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/Octopainter TEst.unity
     guid: 38a704b18e2aca2419adc15cb79f9035
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Piano Test.unity
     guid: 9c9703f0a6b51ff4dba384512d8393ec
+  - enabled: 1
+    path: Assets/Scenes/GameboradProtoype.unity
+    guid: a919224da7821f04da68da3a7cd71826
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 95f5c9577ad6dee4eb5e634cb552457a, type: 2}
