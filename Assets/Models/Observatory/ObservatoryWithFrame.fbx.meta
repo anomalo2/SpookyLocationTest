@@ -3,7 +3,32 @@ guid: 54214169d3463d140bc24d3a28015819
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_FlatTop
+    second: {fileID: 2100000, guid: 613ba50565747fd4db0722c3f4a5c15c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Floors
+    second: {fileID: 2100000, guid: a478a523151026a4b902eaddf17a0993, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_GlassPanels
+    second: {fileID: 2100000, guid: c29116e3594a53749be46f3ddd4bce50, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Walls
+    second: {fileID: 2100000, guid: 7895587b6a7d63c49b2e9d1c33a95483, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_WindowFrame
+    second: {fileID: 2100000, guid: 3edaa16bfccf3624fae24316aac95ba6, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
