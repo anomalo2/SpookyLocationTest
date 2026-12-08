@@ -12,6 +12,8 @@ public class CastlingPuzzle : MonoBehaviour
     public XRGrabInteractable whiteKing;
     public XRGrabInteractable whiteRook;
 
+    public XRGrabInteractable otherPieces;
+
     [Header("Board Sockets")]
     public XRSocketInteractor h1Socket;
     public XRSocketInteractor g1Socket;
@@ -25,6 +27,9 @@ public class CastlingPuzzle : MonoBehaviour
 
     private bool puzzleSolved = false;
     private bool processing = false;
+
+    public bool IsProcessing => processing;
+    public bool IsSolved => puzzleSolved;
 
     void OnEnable()
     {
@@ -94,6 +99,20 @@ public class CastlingPuzzle : MonoBehaviour
             processing = false;
             yield break;
         }
+
+        // Castling requires the rook to be on H1.
+        if (!h1Socket.hasSelection ||
+            h1Socket.firstInteractableSelected != rook)
+        {
+            Debug.LogWarning(
+                "Cannot castle: the rook is not on H1."
+            );
+        
+            processing = false;
+            yield break;
+        }
+
+
 
         Debug.Log("Starting automatic castling.");
 
@@ -175,7 +194,10 @@ public class CastlingPuzzle : MonoBehaviour
 
         // Verify that f1 now owns the rook.
         if (f1Socket.hasSelection &&
-            f1Socket.firstInteractableSelected == rook)
+            f1Socket.firstInteractableSelected == rook &&
+            g1Socket.hasSelection &&
+            g1Socket.firstInteractableSelected ==
+                (IXRSelectInteractable)whiteKing)
         {
             puzzleSolved = true;
 
