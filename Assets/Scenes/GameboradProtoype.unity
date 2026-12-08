@@ -367,19 +367,19 @@ MonoBehaviour:
   priorityDisplayDuration: 3
   typingSpeed: 0.04
   introductionDialogue:
-  - Ughh... my head... WHERE am I?
+  - Ughh... my head... where...where am I?
   - Where is everyone else?
-  - It's quiet...too quiet. I can hear nothing but my thoughts...
-  - Hello?! is anyone here?
+  - Hello?! Is anyone here?
+  - It's quiet...too quiet.
   - I feel like I have been here before...everything feels...FAMILIAR...
-  - Ouch, my head is throbbing, I can't remember how or why I'm here...
+  - Ouch, my head is throbbing...
   - I need to get out of here, let me take a look around...
   generalDialogue:
   - This place looks creepy...
   - There has to be a way out of here.
   - I feel like something is watching me.
   - Maybe I should look around a little more.
-  - I wonder what happened here.
+  - I wonder what happened here...
   - Something doesn't feel right.
   - There must be a clue somewhere.
   - I should probably keep moving.
@@ -387,6 +387,17 @@ MonoBehaviour:
   - I need to figure out how to escape.
   - Maybe I'm missing something.
   - I have a bad feeling about this place.
+  - Have I seen that before?
+  - My head is throbbing...
+  - Someone must have left alll these things here for a reason...
+  - What if I'm not supposed to leave?
+  - Think...think...
+  - You know... a map would've been nice...
+  - Everything is fine...probably.
+  - I suddently have a newfound appreciation for unlocked doors.
+  - I need to stay focused
+  - Maybe I should look at things from a different perspective.
+  - The answer might be right in front of me.
 --- !u!114 &231566865
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -401,11 +412,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ObjectivesTracker
   objectivesText: {fileID: 1362135780}
   objectives:
-  - A picture is worth a thousand words. Listen to what the colors are saying.
-  - Not every key opens a door. Let the right ones sing.
-  - The past is history. Uncover the buried truth.
-  - The darkness leads you astray. Follow the moonlight shine.
-  - '2 Kings enter, only 1 leaves: Make the King fall'
+  - 'The Picture of a Thousand Words:: Listen to what the colors are saying.'
+  - 'The Forgotten Melody: Not every key opens a door.'
+  - 'The Scattered Past:  Uncover the buried truth.'
+  - 'The Blooming Moon: The darkness leads you astray.'
+  - 'The Fallen King: 2 kings enter, only one leaves'
 --- !u!1 &259115078
 GameObject:
   m_ObjectHideFlags: 0
