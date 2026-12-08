@@ -24,6 +24,8 @@ public class IKFootSolver : MonoBehaviour
     public float rayStartYOffset = 0;
     public float rayLength = 1.5f;
 
+    bool anchorInitialized;
+
 
     [Header("Step Filtering")]
     [SerializeField] float minTimeBetweenSteps = 0.15f;   // cooldown per foot
@@ -68,8 +70,19 @@ public class IKFootSolver : MonoBehaviour
 
         if (Physics.Raycast(ray, out RaycastHit info, rayLength, terrainLayer.value))
         {
+
+            if (!anchorInitialized)
+            {
+                stepAnchor = info.point;
+                anchorInitialized = true;
+            }
             // Horizontal-only distance from where the body was at the last step
             Vector3 flatDelta = Vector3.ProjectOnPlane(info.point - stepAnchor, Vector3.up);
+
+            if (Time.frameCount % 30 == 0)
+            {
+                Debug.Log($"{name} flat={flatDelta.magnitude:F3} need>{stepDistance} otherMoving={otherFoot.IsMoving()} lerp={lerp} cooldownOK={Time.time - lastStepTime >= minTimeBetweenSteps}", this);
+            }
 
             if (flatDelta.magnitude > stepDistance
                 && !otherFoot.IsMoving()
@@ -94,6 +107,10 @@ public class IKFootSolver : MonoBehaviour
                 onFootLift?.Invoke();
                 FootLifted?.Invoke(this, oldPosition, lastGroundCollider);
             }
+        }
+        else if (Time.frameCount % 60 == 0)
+        {
+            Debug.LogWarning($"{name}: ray hit nothing. Origin {ray.origin}, length {rayLength}, mask {terrainLayer.value}", this);
         }
 
         if (lerp < 1)

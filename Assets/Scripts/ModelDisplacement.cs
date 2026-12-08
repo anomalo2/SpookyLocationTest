@@ -1,5 +1,7 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.XR;
 
 [DefaultExecutionOrder(100)] // run after other scripts (e.g. the character controller) move things
 public class ModelDisplacement : MonoBehaviour
@@ -33,39 +35,85 @@ public class ModelDisplacement : MonoBehaviour
 
     private bool ready;
     private Vector3 initialForward;
-    private Vector3 rootFromCam;      // flat offset from camera to root at calibration
-    private float rootHeightAboveOrigin;
+    private Vector3 rootFromHeadUnit;   // flat offset root -> head, per unit of avatar scale
+    private float rootHeightUnit;       // root height above the model's feet, per unit scale
     private Quaternion baseWorldRotation;
-    private Quaternion headRotationOffset;
+    private Quaternion headRestOffset;
 
     private float bodyYaw;
     private float idleTimer;
     private float lastCameraYaw;
+
+    private readonly List<XRInputSubsystem> subsystems = new List<XRInputSubsystem>();
 
     private Vector3 BodyForward =>
         Quaternion.AngleAxis(bodyYaw, Vector3.up) * initialForward;
 
     private IEnumerator Start()
     {
-        // Let XR tracking deliver a real head pose before measuring anything.
-        yield return new WaitForSeconds(0.5f);
+        if (headBone == null || rootBone == null)
+        {
+            Debug.LogError("ModelDisplacement: assign rootBone and headBone.", this);
+            yield break;
+        }
 
+        // Measure the model first (runs before the first animation update, so it's the rest pose).
+        // This depends only on the avatar, not on tracking.
         initialForward = transform.forward;
         initialForward.y = 0f;
         initialForward.Normalize();
 
-        Vector3 camFlat = new Vector3(mainCam.position.x, 0f, mainCam.position.z);
-        Vector3 rootFlat = new Vector3(rootBone.position.x, 0f, rootBone.position.z);
-        rootFromCam = rootFlat - camFlat;
+        float s = transform.lossyScale.y;
+        Vector3 d = rootBone.position - headBone.position;
+        rootHeightUnit = (rootBone.position.y - transform.position.y) / s;
+        d.y = 0f;
+        rootFromHeadUnit = d / s;
 
-        rootHeightAboveOrigin = rootBone.position.y - xrOrigin.position.y;
         baseWorldRotation = rootBone.rotation;
 
-        if (headBone != null)
-            headRotationOffset = Quaternion.Inverse(mainCam.rotation) * headBone.rotation;
+        // The head's rest rotation relative to the body's facing direction.
+        Quaternion restBodyRot = Quaternion.LookRotation(initialForward, Vector3.up);
+        headRestOffset = Quaternion.Inverse(restBodyRot) * headBone.rotation;
 
-        lastCameraYaw = GetCameraYaw();
+        // Wait for the headset to actually report tracking (can take seconds on standalone).
+        float timeout = Time.time + 10f;
+        while (Time.time < timeout)
+        {
+            var head = InputDevices.GetDeviceAtXRNode(XRNode.Head);
+            if (head.isValid &&
+                head.TryGetFeatureValue(CommonUsages.isTracked, out bool tracked) && tracked)
+                break;
+            yield return null;
+        }
+        yield return new WaitForSeconds(0.25f);
+
+        ResetYaw();
+
+        // Runtime recenters (app start, headset put on, long-press Oculus button).
+        SubsystemManager.GetSubsystems(subsystems);
+        foreach (var sub in subsystems)
+            sub.trackingOriginUpdated += OnTrackingOriginUpdated;
+
         ready = true;
+    }
+
+    private void OnDestroy()
+    {
+        foreach (var sub in subsystems)
+            if (sub != null) sub.trackingOriginUpdated -= OnTrackingOriginUpdated;
+    }
+
+    private void OnTrackingOriginUpdated(XRInputSubsystem _) => ResetYaw();
+
+    // Face the body the way the player is currently facing.
+    private void ResetYaw()
+    {
+        Vector3 f = mainCam.forward;
+        f.y = 0f;
+        if (f.sqrMagnitude < 0.001f) f = initialForward;
+        bodyYaw = Vector3.SignedAngle(initialForward, f.normalized, Vector3.up);
+        idleTimer = 0f;
+        lastCameraYaw = GetCameraYaw();
     }
 
     private void Update()
@@ -126,12 +174,13 @@ public class ModelDisplacement : MonoBehaviour
 
     private void ApplyToRoot()
     {
+        float s = transform.lossyScale.y;   // follows AvatarHeightScaler automatically
         Quaternion yaw = Quaternion.AngleAxis(bodyYaw, Vector3.up);
 
-        // Absolute placement: camera position + rotated offset. Nothing accumulates.
-        Vector3 local = rootFromCam - initialForward * backOffset * transform.lossyScale.y;
+        // Put the avatar's head under the camera, then push the body back.
+        Vector3 local = rootFromHeadUnit * s - initialForward * backOffset * s;
         Vector3 pos = new Vector3(mainCam.position.x, 0f, mainCam.position.z) + yaw * local;
-        pos.y = xrOrigin.position.y + rootHeightAboveOrigin;
+        pos.y = xrOrigin.position.y + rootHeightUnit * s;
 
         rootBone.SetPositionAndRotation(pos, yaw * baseWorldRotation);
     }
@@ -142,17 +191,13 @@ public class ModelDisplacement : MonoBehaviour
 
         Quaternion bodyRot = Quaternion.LookRotation(BodyForward, Vector3.up);
 
-        Quaternion targetWorld = mainCam.rotation * headRotationOffset;
-        Quaternion targetLocal = Quaternion.Inverse(bodyRot) * targetWorld;
-
-        Vector3 euler = targetLocal.eulerAngles;
+        // Clamp the camera's rotation relative to the body, then apply the bone's rest offset.
+        Quaternion camLocal = Quaternion.Inverse(bodyRot) * mainCam.rotation;
+        Vector3 euler = camLocal.eulerAngles;
         euler.x = Mathf.Clamp(Mathf.DeltaAngle(0f, euler.x), -maxHeadPitch, maxHeadPitch);
         euler.y = Mathf.Clamp(Mathf.DeltaAngle(0f, euler.y), -maxHeadYaw, maxHeadYaw);
 
-        headBone.rotation = Quaternion.Slerp(
-            headBone.rotation,
-            bodyRot * Quaternion.Euler(euler),
-            headFollowSpeed * Time.deltaTime
-        );
+        Quaternion target = bodyRot * Quaternion.Euler(euler) * headRestOffset;
+        headBone.rotation = Quaternion.Slerp(headBone.rotation, target, headFollowSpeed * Time.deltaTime);
     }
 }
