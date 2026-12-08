@@ -36,13 +36,14 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - _AmbientStrength: 0.61
     - _EdgeDiffuse: 0.5
     - _EdgeSpecular: 0.5
     - _RimStrength: 0.5
     - _RimThreshold: 0.2
     - _Smoothness: 0.20504254
     m_Colors:
-    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 0.09433961, g: 0.09404294, b: 0.09404294, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &3109713168161247499
