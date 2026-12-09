@@ -41,17 +41,17 @@ Material:
     m_Floats:
     - _AmbientStrength: 1
     - _Cull: 0
-    - _EdgeDiffuse: 0.266
-    - _EdgeDistanceAttenuation: 0.095
+    - _EdgeDiffuse: 0.79
+    - _EdgeDistanceAttenuation: 0.134
     - _EdgeRim: 0.516
     - _EdgeRimOffset: 0.36
-    - _EdgeShadowAttenuation: 0.28
+    - _EdgeShadowAttenuation: 0.338
     - _EdgeSpecular: 0.08
     - _EdgeSpecularOffset: 0.115
     - _Overlay1Strength: 0.3
     - _QueueControl: 0
     - _RimStrength: 1
-    - _RimThreshold: 0.184
+    - _RimThreshold: 0.16
     - _Smoothness: 0.784
     m_Colors:
     - _Color: {r: 0.8301887, g: 0.67932606, b: 0.576955, a: 1}

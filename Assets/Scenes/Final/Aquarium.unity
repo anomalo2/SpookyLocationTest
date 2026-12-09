@@ -93,7 +93,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 112000000, guid: 89c5192722e9e7a408395e07ab5bf6f3, type: 2}
+  m_LightingDataAsset: {fileID: 112000000, guid: 04f475a56782f83499e6217991f3a7ec, type: 2}
   m_LightingSettings: {fileID: 0}
 --- !u!196 &4
 NavMeshSettings:
@@ -1046,7 +1046,7 @@ Transform:
   m_GameObject: {fileID: 220750289}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 2.83, z: 0}
+  m_LocalPosition: {x: 0, y: 2.83, z: 4.11}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5778,13 +5778,43 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: c70813ec68266e240931bf0fb8dfde34, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1052661291}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c70813ec68266e240931bf0fb8dfde34, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 953070192}
   m_SourcePrefab: {fileID: 100100000, guid: c70813ec68266e240931bf0fb8dfde34, type: 3}
 --- !u!4 &953070190 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: c70813ec68266e240931bf0fb8dfde34, type: 3}
   m_PrefabInstance: {fileID: 953070189}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &953070191 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: c70813ec68266e240931bf0fb8dfde34, type: 3}
+  m_PrefabInstance: {fileID: 953070189}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &953070192
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 953070191}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 5099985409254676301, guid: c70813ec68266e240931bf0fb8dfde34, type: 3}
 --- !u!1001 &967778926
 PrefabInstance:
   m_ObjectHideFlags: 0
