@@ -78,11 +78,12 @@ public class ClockPuzzle : MonoBehaviour
 
     public void ReachedPhase()
     {
-        if (active_phases.Count > 0) { StartCoroutine(NextPhase()); }
+        if (active_phases.Count > 3) { StartCoroutine(NextPhase()); }
 
         else 
         { 
             audioSource.PlayOneShot(chimes[1]);
+            StartCoroutine(Pause());
             musicPlayer.SwitchTrack();
             solved = true;
 
@@ -96,6 +97,11 @@ public class ClockPuzzle : MonoBehaviour
         yield return null;  yield return new WaitWhile(() => audioSource.isPlaying);
 
         SelectPhase();
+    }
+
+    IEnumerator Pause()
+    {
+        yield return null;  yield return new WaitWhile(() => audioSource.isPlaying);
     }
 
     public bool PuzzleComplete() { return solved; }

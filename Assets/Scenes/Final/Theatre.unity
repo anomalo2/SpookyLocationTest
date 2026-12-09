@@ -2178,6 +2178,10 @@ PrefabInstance:
       propertyPath: musicPlayer
       value: 
       objectReference: {fileID: 156893665}
+    - target: {fileID: 1524431561918170348, guid: 4325319281245f742b9b952082ad76c5, type: 3}
+      propertyPath: motif.Array.size
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7311825031014776909, guid: 4325319281245f742b9b952082ad76c5, type: 3}
       propertyPath: m_Name
       value: Piano Puzzle
@@ -2190,6 +2194,11 @@ PrefabInstance:
 --- !u!4 &714008762 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 327905223369417538, guid: 4325319281245f742b9b952082ad76c5, type: 3}
+  m_PrefabInstance: {fileID: 714008761}
+  m_PrefabAsset: {fileID: 0}
+--- !u!82 &714008763 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 2866967880680313936, guid: 4325319281245f742b9b952082ad76c5, type: 3}
   m_PrefabInstance: {fileID: 714008761}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &760835197
@@ -2386,7 +2395,7 @@ PrefabInstance:
     - target: {fileID: 1261468207727002293, guid: 9b1643c14b1d1b745a6af18bb8ff173e, type: 3}
       propertyPath: playable
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 714008763}
     - target: {fileID: 1261468207727002293, guid: 9b1643c14b1d1b745a6af18bb8ff173e, type: 3}
       propertyPath: version2
       value: 
