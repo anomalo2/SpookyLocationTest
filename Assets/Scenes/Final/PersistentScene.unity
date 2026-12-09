@@ -1154,6 +1154,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: XR Origin Final
       objectReference: {fileID: 0}
+    - target: {fileID: 1458139542510935499, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+      propertyPath: m_PhysicsTriggerInteraction
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3827971057163713408, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
       propertyPath: m_Enabled
       value: 0

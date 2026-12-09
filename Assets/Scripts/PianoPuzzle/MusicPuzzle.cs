@@ -133,7 +133,7 @@ public class MusicPuzzle : MonoBehaviour
 
     void Notate(int total, int place, Pitch pitch)
     {
-        Vector3 pos = new Vector3(0f, 0f, 0.175f);
+        Vector3 pos = new Vector3(0f, 0f, 0f);
 
         // Determine Y
 
