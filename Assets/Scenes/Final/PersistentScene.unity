@@ -777,11 +777,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4839529660724416970, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
       propertyPath: m_Volume
-      value: 0.35
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 8236064404429295616, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
       propertyPath: m_Volume
-      value: 0.35
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 9048085827667969166, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'

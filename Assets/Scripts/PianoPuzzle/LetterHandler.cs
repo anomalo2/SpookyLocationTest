@@ -18,12 +18,12 @@ public class LetterHandler : MonoBehaviour
         {
             float speed = 30f; 
             float angle = Mathf.Sin(Time.time * speed) * 15f;
-            transform.rotation = Quaternion.Euler(0f, 0f, angle);
+            transform.localRotation = Quaternion.Euler(0f, 0f, angle);
         }
 
         else
         {
-            transform.rotation = Quaternion.Euler(0f, 0f, 0f);
+            transform.localRotation = Quaternion.Euler(0f, 0f, 0f);
         }
     }
 
