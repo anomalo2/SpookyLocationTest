@@ -1591,6 +1591,7 @@ GameObject:
   - component: {fileID: 9033777730749171194}
   - component: {fileID: 2949547067818575823}
   - component: {fileID: 5163521781731283689}
+  - component: {fileID: 2083813215101177236}
   m_Layer: 0
   m_Name: Octopainter Animatronic
   m_TagString: Untagged
@@ -1651,6 +1652,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3c10ffbe6d4e1674ea779697ea6bb18a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ColorPuzzle
+  musicPlayer: {fileID: 0}
+  puzzleFeedback: {fileID: 2083813215101177236}
   sound_effects:
   - {fileID: 8300000, guid: 94e6ba771bb83bf40a77466205914eee, type: 3}
   - {fileID: 8300000, guid: 1f90ff3af4c52da4ab314a5fd455b882, type: 3}
@@ -1766,6 +1769,21 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &2083813215101177236
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2413102592804934513}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62f882e57e97b0c4dbb205a75f61f751, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleFeedback
+  objectiveNumber: 1
+  incorrectDialogue: 'That wasn''t the right color... I need to pay more attention. '
+  successDialogue: I finally did it! The colors were so mesmerizing!
 --- !u!1 &2577701724455454797
 GameObject:
   m_ObjectHideFlags: 0

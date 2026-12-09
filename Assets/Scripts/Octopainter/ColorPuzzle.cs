@@ -8,6 +8,8 @@ public enum Colors { Red, Blue, Yellow, Black, Purple, Green, Orange };
 public class ColorPuzzle : MonoBehaviour
 {
     [SerializeField] BackgroundMusic musicPlayer;
+    [Header("Puzzle Feedback")]
+    [SerializeField] private PuzzleFeedback puzzleFeedback;
 
     [SerializeField] 
     private List<AudioClip> sound_effects = new List<AudioClip>();
@@ -186,27 +188,35 @@ public class ColorPuzzle : MonoBehaviour
         }
     }
 
+   
     IEnumerator IncorrectSequence(Colors color)
-    { 
+    {
         StopCoroutine(SelectColor());
-        audioSource.PlayOneShot(sound_effects[4]); 
-
-        yield return null;  yield return new WaitWhile(() => audioSource.isPlaying);
-
-        if (triggerSequence == false) 
-        { 
-            if (phase == "primary") 
-            { 
+        audioSource.PlayOneShot(sound_effects[4]);
+    
+        // Display incorrect answer dialogue
+        puzzleFeedback?.ShowIncorrectMove();
+    
+        yield return null;
+        yield return new WaitWhile(() => audioSource.isPlaying);
+    
+        if (triggerSequence == false)
+        {
+            if (phase == "primary")
+            {
                 Colors[] randColor = (Colors[])Enum.GetValues(typeof(Colors));
                 active_colors.Add(randColor[UnityEngine.Random.Range(0, 4)]);
             }
-
-            else { active_colors.Add(playable_colors[0]); }
+            else
+            {
+                active_colors.Add(playable_colors[0]);
+            }
         }
-
+    
         StartCoroutine(ResetButtons("pop"));
         StartCoroutine(SelectColor());
     }
+    
     
 
     IEnumerator ValidateColor(Colors color)
@@ -290,29 +300,45 @@ public class ColorPuzzle : MonoBehaviour
     public IEnumerator Begin()
     {
         musicPlayer.turnOff = true;
+    
         start = true;
         audioSource.PlayOneShot(sound_effects[0]);
         animator.SetTrigger("Rotate");
-        yield return null;  yield return new WaitWhile(() => audioSource.isPlaying);
-        
+    
+        yield return null;
+        yield return new WaitWhile(() => audioSource.isPlaying);
+    
         InitializeColors();
         StartCoroutine(SelectColor());
     }
 
+
+   
     public IEnumerator EndSequence()
     {
-        yield return null;  yield return new WaitWhile(() => audioSource.isPlaying);
+        yield return null;
+        yield return new WaitWhile(() => audioSource.isPlaying);
         audioSource.PlayOneShot(sound_effects[5]);
-
+    
         animator.SetTrigger("Break");
         animator.SetTrigger("Speak");
-        yield return null;  yield return new WaitWhile(() => audioSource.isPlaying);
-
+    
+        yield return null;
+        yield return new WaitWhile(() => audioSource.isPlaying);
+    
         solved = true;
+    
+        // Complete the objective and display success dialogue
+        puzzleFeedback?.CompletePuzzle();
+    
+        // Restore background music and switch tracks
         musicPlayer.turnOff = false;
         musicPlayer.SwitchTrack();
+    
         StopAllCoroutines();
     }
+    
+    
 
     public bool PuzzleComplete() { return solved; }
 

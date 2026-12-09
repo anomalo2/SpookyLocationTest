@@ -27833,6 +27833,7 @@ GameObject:
   - component: {fileID: 1524431561918170348}
   - component: {fileID: 2866967880680313936}
   - component: {fileID: 6167936181503522492}
+  - component: {fileID: 5785077960972046098}
   m_Layer: 0
   m_Name: Piano Puzzle
   m_TagString: Untagged
@@ -27878,6 +27879,7 @@ MonoBehaviour:
   staff: {fileID: 4752248621805764478}
   phantom: {fileID: 6974032283725700327}
   noteSinger: {fileID: 364707549079136882}
+  puzzleFeedback: {fileID: 5785077960972046098}
   motif:
   - note: 0
     accidental: 0
@@ -28223,6 +28225,21 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &5785077960972046098
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7311825031014776909}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62f882e57e97b0c4dbb205a75f61f751, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleFeedback
+  objectiveNumber: 2
+  incorrectDialogue: 'That doesn''t sound quite right... let me listen more closely. '
+  successDialogue: 'That sounded really good! Music to my ears...literally. '
 --- !u!1 &7443243191122407651
 GameObject:
   m_ObjectHideFlags: 0
