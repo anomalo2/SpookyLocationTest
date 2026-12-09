@@ -6,7 +6,7 @@ public class BigHandHandler : MonoBehaviour
 
     [SerializeField] private ClockPuzzle lunarClock;
     [SerializeField] private GameObject plate;
-    [SerializeField] private GameObject player;
+    private GameObject player = VRCameraPointer.CameraReference;
     private AudioSource audioSource;
 
     [SerializeField] private float zOffset = 3;
