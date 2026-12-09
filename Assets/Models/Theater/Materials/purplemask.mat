@@ -37,7 +37,7 @@ Material:
     - _RimThreshold: 0.66
     - _Smoothness: 0.784
     m_Colors:
-    - _Color: {r: 0.2721601, g: 0.120544985, b: 0.72327036, a: 1}
+    - _Color: {r: 0.14716971, g: 0.07302949, b: 0.07614704, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &879425956195639681

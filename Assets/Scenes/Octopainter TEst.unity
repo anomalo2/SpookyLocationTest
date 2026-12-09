@@ -1075,11 +1075,11 @@ PrefabInstance:
     - target: {fileID: 369074131131924215, guid: 5e38c96266d4f37459868e74bb5102bb, type: 3}
       propertyPath: m_HoverEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 8504639049158320066}
+      objectReference: {fileID: 0}
     - target: {fileID: 369074131131924215, guid: 5e38c96266d4f37459868e74bb5102bb, type: 3}
       propertyPath: m_SelectEntered.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 8504639049158320066}
+      objectReference: {fileID: 0}
     - target: {fileID: 369074131131924215, guid: 5e38c96266d4f37459868e74bb5102bb, type: 3}
       propertyPath: m_HoverEntered.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
@@ -1132,6 +1132,10 @@ PrefabInstance:
       propertyPath: m_RequestedTrackingOriginMode
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 5027775621348911199, guid: 5e38c96266d4f37459868e74bb5102bb, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5410528232110216775, guid: 5e38c96266d4f37459868e74bb5102bb, type: 3}
       propertyPath: m_PhysicsTriggerInteraction
       value: 2
@@ -1146,7 +1150,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6129284033040930439, guid: 5e38c96266d4f37459868e74bb5102bb, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.442
+      value: 1.1
       objectReference: {fileID: 0}
     - target: {fileID: 6129284033040930439, guid: 5e38c96266d4f37459868e74bb5102bb, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1184,7 +1188,7 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 842519993}
   m_SourcePrefab: {fileID: 100100000, guid: 5e38c96266d4f37459868e74bb5102bb, type: 3}
---- !u!1001 &2016874332232021066
+--- !u!1001 &4376145354691877737
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -1192,77 +1196,62 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
       propertyPath: m_LocalPosition.y
       value: 0.388
       objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
       propertyPath: m_LocalPosition.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
       propertyPath: m_LocalRotation.w
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
       propertyPath: m_LocalRotation.x
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
       propertyPath: m_LocalRotation.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
       propertyPath: m_LocalRotation.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4726762790058268938, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
+    - target: {fileID: 2413102592804934513, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
       propertyPath: m_Name
       value: Octopainter Animatronic
-      objectReference: {fileID: 0}
-    - target: {fileID: 4726762790058268938, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
---- !u!114 &8504639049158320066 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1065827436001498494, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
-  m_PrefabInstance: {fileID: 2016874332232021066}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8f0191839fd01534b8a0ed2f12b67fc3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ButtonManager
+  m_SourcePrefab: {fileID: 100100000, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 734508214}
   - {fileID: 2075834118}
-  - {fileID: 2016874332232021066}
+  - {fileID: 4376145354691877737}
   - {fileID: 1240224351}
   - {fileID: 2145747944}
   - {fileID: 502562400}

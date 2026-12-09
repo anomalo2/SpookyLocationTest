@@ -42,6 +42,10 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _EmissionMask:
+        m_Texture: {fileID: 2800000, guid: b5bb9bf6746932f4c85d15422fd4fc06, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _NormalMap:
         m_Texture: {fileID: 2800000, guid: cdebec39dbf81a14688e1de8d12897b4, type: 3}
         m_Scale: {x: 1, y: 1}
@@ -53,12 +57,12 @@ Material:
     - _EdgeDistanceAttenuation: 0.109
     - _EdgeShadowAttenuation: 1
     - _EdgeSpecular: 0.5
-    - _EmissiveStrength: 0
+    - _EmissiveStrength: -3.72
     - _RimStrength: 2.35
     - _RimThreshold: 0.2
-    - _Smoothness: 0.132
+    - _Smoothness: 0.069
     - _SpecularStrength: 1
     m_Colors:
-    - _Color: {r: 0.115877464, g: 0.19496846, b: 0.18366975, a: 1}
+    - _Color: {r: 0.006289184, g: 0.006289184, b: 0.006289184, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

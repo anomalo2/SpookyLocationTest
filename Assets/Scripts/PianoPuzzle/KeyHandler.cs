@@ -5,14 +5,16 @@ public class KeyHandler : MonoBehaviour
 {
     [SerializeField] public AudioClip sound;
     public Pitch pitch;
-
-    private bool trigger = false;
     
+    private MusicPuzzle conductor;
     private AudioSource audioSource;
     private Animator animator;
 
+    private bool trigger = false;
+
     void Awake()
     {
+        conductor = transform.parent.parent.parent.GetComponent<MusicPuzzle>();
         audioSource = GetComponentInParent<AudioSource>();
         animator = GetComponent<Animator>();
     }
@@ -26,6 +28,9 @@ public class KeyHandler : MonoBehaviour
     {
         audioSource.PlayOneShot(sound);
         animator.SetTrigger("Press");
+
+        if (conductor.start == false) { conductor.Summon(pitch); }
+        else { conductor.Played(pitch); }
     }
 
     public void Released()
