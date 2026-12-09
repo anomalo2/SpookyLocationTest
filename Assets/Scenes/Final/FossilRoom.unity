@@ -707,6 +707,50 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &200763749
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 200763750}
+  - component: {fileID: 200763751}
+  m_Layer: 0
+  m_Name: FossilRoomManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &200763750
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 200763749}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.15345, y: -0, z: 0.21993}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &200763751
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 200763749}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4370ff31d978e04f927cd4ee13501e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FossilRoomManager
 --- !u!1 &206638203
 GameObject:
   m_ObjectHideFlags: 0
@@ -3008,6 +3052,75 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2774220344278030320, guid: 6254a9e380034c94c97673baa50f51db, type: 3}
   m_PrefabInstance: {fileID: 909935929}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &946834272
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2030926494469841193, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
+      propertyPath: m_Name
+      value: RecallPoint
+      objectReference: {fileID: 0}
+    - target: {fileID: 2441048226024221046, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2441048226024221046, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.727
+      objectReference: {fileID: 0}
+    - target: {fileID: 2441048226024221046, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2441048226024221046, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2441048226024221046, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2441048226024221046, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2441048226024221046, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2441048226024221046, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2441048226024221046, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2441048226024221046, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7398014947196230687, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
+      propertyPath: onHoldComplete.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 200763751}
+    - target: {fileID: 7398014947196230687, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
+      propertyPath: onHoldComplete.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: LoadHubRoom
+      objectReference: {fileID: 0}
+    - target: {fileID: 7398014947196230687, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
+      propertyPath: onHoldComplete.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: FossilRoomManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
 --- !u!1001 &1084045484
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7028,3 +7141,5 @@ SceneRoots:
   - {fileID: 435375097}
   - {fileID: 700334360}
   - {fileID: 2115064410}
+  - {fileID: 200763750}
+  - {fileID: 946834272}
