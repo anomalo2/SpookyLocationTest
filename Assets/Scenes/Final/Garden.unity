@@ -7767,7 +7767,7 @@ GameObject:
   m_Component:
   - component: {fileID: 251016678}
   m_Layer: 0
-  m_Name: Pivot
+  m_Name: CHESS
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17873,6 +17873,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 251016678}
     m_Modifications:
+    - target: {fileID: 158276490048198418, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 410097090476468700, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 808968490636210287, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 878841269297237127, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1031551736890313282, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
       propertyPath: musicPlayer
       value: 
@@ -17917,9 +17933,57 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2170516697152529672, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2628602353086619485, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2925773445364267181, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3849589426545305110, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4927064649299778376, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5619955850981649764, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5987786624881387851, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6194072075414614192, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6892343248826699822, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7404240678134554308, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7610140215210707132, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8313051783412403906, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
       propertyPath: m_Name
       value: UpdatedChess
+      objectReference: {fileID: 0}
+    - target: {fileID: 8370201349622200683, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
