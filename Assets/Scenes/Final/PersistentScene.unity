@@ -207,8 +207,8 @@ Canvas:
   m_GameObject: {fileID: 177379676}
   m_Enabled: 1
   serializedVersion: 3
-  m_RenderMode: 0
-  m_Camera: {fileID: 0}
+  m_RenderMode: 1
+  m_Camera: {fileID: 1421650284}
   m_PlaneDistance: 100
   m_PixelPerfect: 0
   m_ReceivesEvents: 1
@@ -535,6 +535,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneController
   loading: {fileID: 280825722}
+--- !u!20 &1421650284 stripped
+Camera:
+  m_CorrespondingSourceObject: {fileID: 683138430901979903, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+  m_PrefabInstance: {fileID: 2120349281}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1818903951
 GameObject:
   m_ObjectHideFlags: 0
@@ -667,6 +672,10 @@ PrefabInstance:
     - target: {fileID: 1437832851524244401, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
       propertyPath: m_Name
       value: XR Origin Final
+      objectReference: {fileID: 0}
+    - target: {fileID: 3827971057163713408, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

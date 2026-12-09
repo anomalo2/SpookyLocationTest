@@ -7,11 +7,12 @@ public enum Phases { New, WaxingCrescent, FirstQuater, WaxingGibbous, Full, Wani
 
 public class ClockPuzzle : MonoBehaviour
 {
-    [SerializeField] private AudioClip chime;
+    [SerializeField] 
+    private List<AudioClip> chimes = new List<AudioClip>();
 
     [SerializeField] private LittleHandHandler littleHand;
     [SerializeField] private BigHandHandler bigHand;
-    private AudioSource audioSource;
+    public AudioSource audioSource;
 
     private List<Phases> active_phases = new List<Phases>();
 
@@ -46,6 +47,8 @@ public class ClockPuzzle : MonoBehaviour
 
     void SelectPhase()
     {
+        littleHand.reached = false;
+
         if (active_phases.Count == 8)
         {
             currentPhase = Phases.LastQuater;
@@ -57,24 +60,30 @@ public class ClockPuzzle : MonoBehaviour
             int phaseIndex = UnityEngine.Random.Range(0, active_phases.Count);
             currentPhase = active_phases[phaseIndex];
             active_phases.Remove(currentPhase);
+            
+            littleHand.Reorientate();
         }
+    }
 
+    public void ReachedAngle()
+    {
         bigHand.Reset();
     }
 
     public void ReachedPhase()
     {
-        if (active_phases.Count > 0) 
-        { 
-            StartCoroutine(NextPhase()); 
-        }
+        if (active_phases.Count > 0) { StartCoroutine(NextPhase()); }
 
-        else { solved = true; }
+        else 
+        { 
+            audioSource.PlayOneShot(chimes[1]);
+            solved = true; 
+        }
     }
 
     IEnumerator NextPhase()
     {
-        audioSource.PlayOneShot(chime);
+        audioSource.PlayOneShot(chimes[0]);
         yield return null;  yield return new WaitWhile(() => audioSource.isPlaying);
 
         SelectPhase();

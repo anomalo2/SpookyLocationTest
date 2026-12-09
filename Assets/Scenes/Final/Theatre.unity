@@ -5848,7 +5848,7 @@ GameObject:
   - component: {fileID: 2015838091}
   - component: {fileID: 2015838090}
   - component: {fileID: 2015838089}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: stage
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6753,6 +6753,10 @@ PrefabInstance:
     - target: {fileID: 1076064571952913580, guid: a6b56ea397280274ea04f993849ac738, type: 3}
       propertyPath: m_Name
       value: stand
+      objectReference: {fileID: 0}
+    - target: {fileID: 1076064571952913580, guid: a6b56ea397280274ea04f993849ac738, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 4414815799218728485, guid: a6b56ea397280274ea04f993849ac738, type: 3}
       propertyPath: m_LocalPosition.x
