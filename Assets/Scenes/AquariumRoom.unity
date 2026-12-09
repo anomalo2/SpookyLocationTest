@@ -2961,7 +2961,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BackgroundMusic
   version2: {fileID: 8300000, guid: b7694951be95c04438cbb7e3197f94c6, type: 3}
   playable: {fileID: 1796013084}
-  musicVolume: 1
+  musicVolume: 0.9
+  turnOff: 0
 --- !u!4 &529666801
 Transform:
   m_ObjectHideFlags: 0

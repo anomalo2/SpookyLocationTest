@@ -6,7 +6,9 @@ public class BigHandHandler : MonoBehaviour
 
     [SerializeField] private ClockPuzzle lunarClock;
     [SerializeField] private GameObject plate;
-    [SerializeField] private GameObject player;
+    [SerializeField] private Animator indicator;
+
+    private GameObject player = VRCameraPointer.CameraReference;
     private AudioSource audioSource;
 
     [SerializeField] private float zOffset = 3;
@@ -33,9 +35,17 @@ public class BigHandHandler : MonoBehaviour
         {
             if (returned == false)
             {
-                if ((player.transform.position.z <= 0.55) && (player.transform.position.z >= -0.55)) { returned = true; }
+                if ((player.transform.position.z <= 0.55) && (player.transform.position.z >= -0.55)) 
+                { 
+                    indicator.SetTrigger("Deactivate");
+                    returned = true; 
+                }
 
-                else { return; }
+                else 
+                { 
+                    indicator.SetTrigger("Activate");
+                    return; 
+                }
             }
 
             if (audioSource.isPlaying == false)

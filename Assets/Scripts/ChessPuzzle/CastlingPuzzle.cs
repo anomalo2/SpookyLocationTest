@@ -31,6 +31,8 @@ public class CastlingPuzzle : MonoBehaviour
     public bool IsProcessing => processing;
     public bool IsSolved => puzzleSolved;
 
+    [SerializeField] BackgroundMusic musicPlayer;
+
     void OnEnable()
     {
         if (g1Socket != null)
@@ -199,6 +201,7 @@ public class CastlingPuzzle : MonoBehaviour
             g1Socket.firstInteractableSelected ==
                 (IXRSelectInteractable)whiteKing)
         {
+            musicPlayer.SwitchTrack();
             puzzleSolved = true;
 
             Debug.Log("Rook successfully attached to f1!");

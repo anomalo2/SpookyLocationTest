@@ -926,7 +926,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2441048226024221046, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.247
+      value: 0.711
       objectReference: {fileID: 0}
     - target: {fileID: 2441048226024221046, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
       propertyPath: m_LocalPosition.z
@@ -971,6 +971,10 @@ PrefabInstance:
     - target: {fileID: 7398014947196230687, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
       propertyPath: onHoldComplete.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: AquariumManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8111416769668923384, guid: 19eb024436bd32b428681b2c4e60fab4, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3482,8 +3486,8 @@ Transform:
   m_GameObject: {fileID: 610684039}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.83762, y: 2.58376, z: 2.337}
-  m_LocalScale: {x: 0.8, y: 0.8, z: 0.8}
+  m_LocalPosition: {x: -0.83762, y: 1.52, z: 1.31}
+  m_LocalScale: {x: 0.6, y: 0.6, z: 0.6}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 2087799651}
@@ -3552,7 +3556,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8897093224900880590, guid: 7858adb979fdd244aa99d953224eaca3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.687
+      value: -1.314
       objectReference: {fileID: 0}
     - target: {fileID: 8897093224900880590, guid: 7858adb979fdd244aa99d953224eaca3, type: 3}
       propertyPath: m_LocalPosition.y
@@ -4297,7 +4301,7 @@ Transform:
   m_GameObject: {fileID: 741846506}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: -0, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: -7, y: 8.100002, z: -3.7960196}
+  m_LocalPosition: {x: -7, y: 8, z: -3.8}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5936,7 +5940,7 @@ Transform:
   m_GameObject: {fileID: 983398451}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: -0, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: -17, y: 8.100002, z: -3.7960196}
+  m_LocalPosition: {x: -17.23, y: 8.100002, z: -3.7960196}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6598,15 +6602,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f8423050d2c8b2a4e9d847d7d34630e1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.6633875
+      value: -0.362
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f8423050d2c8b2a4e9d847d7d34630e1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.7248435
+      value: -2.643
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f8423050d2c8b2a4e9d847d7d34630e1, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.37250742
+      value: 0.285
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f8423050d2c8b2a4e9d847d7d34630e1, type: 3}
       propertyPath: m_LocalRotation.w
@@ -10336,7 +10340,7 @@ Transform:
   m_GameObject: {fileID: 1552656399}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.5, y: -3.73, z: -2.5}
+  m_LocalPosition: {x: -2.02, y: -3.743, z: -1.78}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -14489,11 +14493,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
   m_PrefabInstance: {fileID: 2087799650}
   m_PrefabAsset: {fileID: 0}
---- !u!82 &2087799652 stripped
-AudioSource:
-  m_CorrespondingSourceObject: {fileID: 6403868073000124678, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
-  m_PrefabInstance: {fileID: 2087799650}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2103376538
 GameObject:
   m_ObjectHideFlags: 0
@@ -14909,11 +14908,15 @@ PrefabInstance:
     - target: {fileID: 1261468207727002293, guid: 9b1643c14b1d1b745a6af18bb8ff173e, type: 3}
       propertyPath: playable
       value: 
-      objectReference: {fileID: 2087799652}
+      objectReference: {fileID: 0}
     - target: {fileID: 1261468207727002293, guid: 9b1643c14b1d1b745a6af18bb8ff173e, type: 3}
       propertyPath: version2
       value: 
       objectReference: {fileID: 8300000, guid: b7694951be95c04438cbb7e3197f94c6, type: 3}
+    - target: {fileID: 1261468207727002293, guid: 9b1643c14b1d1b745a6af18bb8ff173e, type: 3}
+      propertyPath: musicVolume
+      value: 0.9
+      objectReference: {fileID: 0}
     - target: {fileID: 2512539208936916740, guid: 9b1643c14b1d1b745a6af18bb8ff173e, type: 3}
       propertyPath: m_Name
       value: MusicPlayer

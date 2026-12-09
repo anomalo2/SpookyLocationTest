@@ -15,42 +15,31 @@ public class BackgroundMusic : MonoBehaviour
     {
         audioSource = GetComponent<AudioSource>();
         audioSource.volume = 0f;
+        fade = 1;
         audioSource.loop = true;
     }
 
     void Update()
     {
-        if (playable != null)
+        if (turnOff == true)
         {
-            if (playable.isPlaying == true) 
-            { 
-                audioSource.Stop(); 
-                fade = 0; 
-            }
-
-            else 
-            {
-                if (turnOff == false) 
-                {
-                    audioSource.Play();
-                    fade = 1;
-                }
-
-                else { fade = 0; }
-            }
+            fade = 0;
         }
 
         if ((fade == 0) && (audioSource.volume > 0f))
         {
             audioSource.volume -= 0.05f;
 
-            if (audioSource.volume <= 0f) { audioSource.Stop(); }
+            if (audioSource.volume <= 0f) 
+            {
+                audioSource.Stop(); 
+            }
             if (turnOff == true) { return; }
         }
 
         else if ((fade == 1) && (audioSource.volume < musicVolume))
         {
-            audioSource.volume += 0.1f;
+            audioSource.volume += 0.025f;
         }
 
         if (change == true)
@@ -59,6 +48,7 @@ public class BackgroundMusic : MonoBehaviour
             {
                 audioSource.clip = version2;
                 fade = 1;
+                audioSource.Play();
             }
         }
     }
