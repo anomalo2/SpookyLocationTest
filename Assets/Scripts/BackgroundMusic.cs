@@ -30,8 +30,13 @@ public class BackgroundMusic : MonoBehaviour
 
             else 
             {
-                audioSource.Play();
-                fade = 1;
+                if (turnOff == false) 
+                {
+                    audioSource.Play();
+                    fade = 1;
+                }
+
+                else { fade = 0; }
             }
         }
 
@@ -45,7 +50,7 @@ public class BackgroundMusic : MonoBehaviour
 
         else if ((fade == 1) && (audioSource.volume < musicVolume))
         {
-            audioSource.volume += 0.05f;
+            audioSource.volume += 0.1f;
         }
 
         if (change == true)

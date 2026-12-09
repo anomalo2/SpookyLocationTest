@@ -299,16 +299,21 @@ public class ColorPuzzle : MonoBehaviour
 
     public IEnumerator Begin()
     {
+        musicPlayer.turnOff = true;
+    
         start = true;
         audioSource.PlayOneShot(sound_effects[0]);
         animator.SetTrigger("Rotate");
-        yield return null;  yield return new WaitWhile(() => audioSource.isPlaying);
-        
+    
+        yield return null;
+        yield return new WaitWhile(() => audioSource.isPlaying);
+    
         InitializeColors();
         StartCoroutine(SelectColor());
     }
 
 
+   
     public IEnumerator EndSequence()
     {
         yield return null;
@@ -317,6 +322,7 @@ public class ColorPuzzle : MonoBehaviour
     
         animator.SetTrigger("Break");
         animator.SetTrigger("Speak");
+    
         yield return null;
         yield return new WaitWhile(() => audioSource.isPlaying);
     
@@ -325,9 +331,13 @@ public class ColorPuzzle : MonoBehaviour
         // Complete the objective and display success dialogue
         puzzleFeedback?.CompletePuzzle();
     
+        // Restore background music and switch tracks
+        musicPlayer.turnOff = false;
         musicPlayer.SwitchTrack();
+    
         StopAllCoroutines();
     }
+    
     
 
     public bool PuzzleComplete() { return solved; }

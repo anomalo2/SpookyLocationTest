@@ -7,6 +7,8 @@ public enum Phases { New, WaxingCrescent, FirstQuater, WaxingGibbous, Full, Wani
 
 public class ClockPuzzle : MonoBehaviour
 {
+    [SerializeField] BackgroundMusic musicPlayer;
+
     [SerializeField] 
     private List<AudioClip> chimes = new List<AudioClip>();
 
@@ -77,6 +79,7 @@ public class ClockPuzzle : MonoBehaviour
         else 
         { 
             audioSource.PlayOneShot(chimes[1]);
+            musicPlayer.SwitchTrack();
             solved = true; 
         }
     }

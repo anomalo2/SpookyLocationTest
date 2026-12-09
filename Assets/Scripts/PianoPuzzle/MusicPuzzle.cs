@@ -30,6 +30,8 @@ public class Melody
 
 public class MusicPuzzle : MonoBehaviour
 {
+    [SerializeField] private BackgroundMusic musicPlayer;
+
     [SerializeField] public GameObject SymbolPrefab;
     [SerializeField] private GameObject staff;
     [SerializeField] private PhantomHandler phantom;
@@ -200,6 +202,7 @@ public class MusicPuzzle : MonoBehaviour
     }
 
     
+   
     IEnumerator EndPhrase()
     {
         yield return null;
@@ -219,8 +222,13 @@ public class MusicPuzzle : MonoBehaviour
         // Notify the objectives and dialogue systems
         puzzleFeedback?.CompletePuzzle();
     
+        // Restore background music and switch tracks
+        musicPlayer.turnOff = false;
+        musicPlayer.SwitchTrack();
+    
         StopAllCoroutines();
     }
+    
     
 
 
@@ -258,6 +266,7 @@ public class MusicPuzzle : MonoBehaviour
 
             else
             {
+                musicPlayer.turnOff = true;
                 animator.SetTrigger("Start");
             }
         }
