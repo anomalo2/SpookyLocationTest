@@ -35,6 +35,10 @@ public class MusicPuzzle : MonoBehaviour
     [SerializeField] private PhantomHandler phantom;
     [SerializeField] private ParticleSystem noteSinger;
 
+    [Header("Puzzle Feedback")]
+    [SerializeField] private PuzzleFeedback puzzleFeedback;
+
+
     [SerializeField] 
     private List<Pitch> motif = new List<Pitch>();
 
@@ -195,21 +199,29 @@ public class MusicPuzzle : MonoBehaviour
         phantom.NodAlong(true);
     }
 
+    
     IEnumerator EndPhrase()
     {
-        yield return null;  yield return new WaitWhile(() => phantom.audioSource.isPlaying);
+        yield return null;
+        yield return new WaitWhile(() => phantom.audioSource.isPlaying);
+    
         for (int i = 0; i < requiem.Count; i++)
         {
             phantom.Sing(requiem[i].pitch);
             SingNote(requiem[i].pitch);
             yield return new WaitForSeconds(requiem[i].duration);
         }
-
+    
         phantom.Mock();
         phantom.Fade();
         solved = true;
+    
+        // Notify the objectives and dialogue systems
+        puzzleFeedback?.CompletePuzzle();
+    
         StopAllCoroutines();
     }
+    
 
 
     public void Played(Pitch pitch)
