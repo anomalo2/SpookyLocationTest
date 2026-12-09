@@ -80,31 +80,31 @@ public class NewMonoBehaviourScript : MonoBehaviour
 
         if (direction == 0)
         {
-            movement = start + (new Vector3(x, y, 0f) * down);
+            movement = start + (new Vector3(y, x, 0f) * down);
 
-            Vector3 rotation = movement - start;
+            Vector3 rotation = movement - transform.position;
 
             if ((rotation.y / height > 0.6f) || (rotation.y / height < 0.3f))
             {
-                transform.right = rotation.normalized;
+                transform.up = rotation.normalized;
             }
         }
         else if (direction == 1)
         {
             movement = start + (new Vector3(x, 0f, y) * down);
 
-            Vector3 rotation = movement - start;
+            Vector3 rotation = movement - transform.position;
 
             if ((rotation.z / height > 0.6f) || (rotation.z / height < 0.3f))
             {
-                transform.right = rotation.normalized;
+                transform.forward = rotation.normalized;
             }
         }
         else
         {
             movement = start + (new Vector3(y, 0f, x) * down);
 
-            Vector3 rotation = movement - start;
+            Vector3 rotation = movement - transform.position;
 
             if ((rotation.x / height > 0.6f) || (rotation.x / height < 0.3f))
             {
