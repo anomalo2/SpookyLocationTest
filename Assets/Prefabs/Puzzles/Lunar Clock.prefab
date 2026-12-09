@@ -463,6 +463,7 @@ GameObject:
   - component: {fileID: 8286284273991153681}
   - component: {fileID: 1197971132069102907}
   - component: {fileID: 5044485927561855128}
+  - component: {fileID: 1213144626295522689}
   m_Layer: 0
   m_Name: Lunar Clock
   m_TagString: Untagged
@@ -501,6 +502,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1da1568d86e003a4ab045378741905ed, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClockPuzzle
+  musicPlayer: {fileID: 0}
+  puzzleFeedback: {fileID: 1213144626295522689}
   chimes:
   - {fileID: 8300000, guid: 305003d22e6db9244886fda0f475999a, type: 3}
   - {fileID: 8300000, guid: 517575cdd65ed2f49a8c3ca325020d31, type: 3}
@@ -606,6 +609,21 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1213144626295522689
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1765818913216407365}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62f882e57e97b0c4dbb205a75f61f751, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleFeedback
+  objectiveNumber: 4
+  incorrectDialogue: Something about these moon phases seems off...
+  successDialogue: The stars are finally aligning for me!
 --- !u!1 &2011585508503174047
 GameObject:
   m_ObjectHideFlags: 0
@@ -2399,7 +2417,7 @@ MonoBehaviour:
   lockSFX: {fileID: 8300000, guid: a014891b6b8bb7042876e51d8b2acf2a, type: 3}
   lunarClock: {fileID: 1197971132069102907}
   plate: {fileID: 0}
-  player: {fileID: 0}
+  indicator: {fileID: 0}
   zOffset: 3
   targetDirection: 0
   currentAngle: 0

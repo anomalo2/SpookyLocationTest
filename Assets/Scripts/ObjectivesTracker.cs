@@ -105,36 +105,36 @@ public class ObjectivesTracker : MonoBehaviour
             $"({completedObjectives.Count}/{ObjectiveCount})</b>"
         );
 
-        display.AppendLine();
+        //display.AppendLine();
 
-        for (int i = 0; i < ObjectiveCount; i++)
-        {
-            int objectiveNumber = i + 1;
+        //for (int i = 0; i < ObjectiveCount; i++)
+        //{
+        //    int objectiveNumber = i + 1;
 
-            string objectiveName =
-                $"Objective {objectiveNumber}";
+        //    string objectiveName =
+        //        $"Objective {objectiveNumber}";
 
-            if (objectives != null &&
-                i < objectives.Length &&
-                !string.IsNullOrWhiteSpace(objectives[i]))
-            {
-                objectiveName = objectives[i];
-            }
+        //    if (objectives != null &&
+        //        i < objectives.Length &&
+        //        !string.IsNullOrWhiteSpace(objectives[i]))
+        //    {
+        //        objectiveName = objectives[i];
+        //    }
 
-            if (IsObjectiveCompleted(objectiveNumber))
-            {
-                display.AppendLine(
-                    $"<color=#7CFF91>[X] " +
-                    $"<s>{objectiveName}</s></color>"
-                );
-            }
-            else
-            {
-                display.AppendLine(
-                    $"[ ] {objectiveName}"
-                );
-            }
-        }
+        //    if (IsObjectiveCompleted(objectiveNumber))
+        //    {
+        //        display.AppendLine(
+        //            $"<color=#7CFF91>[X] " +
+        //            $"<s>{objectiveName}</s></color>"
+        //        );
+        //    }
+        //    else
+        //    {
+        //        display.AppendLine(
+        //            $"[ ] {objectiveName}"
+        //        );
+        //    }
+        //}
 
         objectivesText.text = display.ToString();
 
