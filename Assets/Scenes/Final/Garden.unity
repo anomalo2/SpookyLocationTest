@@ -7757,6 +7757,38 @@ Transform:
   - {fileID: 341596997}
   m_Father: {fileID: 273488169}
   m_LocalEulerAnglesHint: {x: 0, y: -60.296, z: 0}
+--- !u!1 &251016677
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 251016678}
+  m_Layer: 0
+  m_Name: Pivot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &251016678
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 251016677}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0.024196573, z: -0, w: 0.9997072}
+  m_LocalPosition: {x: -0.626, y: -0.0026891232, z: -0.152}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 601854244}
+  m_Father: {fileID: 852163723}
+  m_LocalEulerAnglesHint: {x: 0, y: -2.773, z: 0}
 --- !u!1001 &254154758
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17832,6 +17864,68 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 5752105476961817693, guid: 9d642dd3a2ff904da90e9417ae5cddec, type: 3}
   m_PrefabInstance: {fileID: 601538109}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &601854243
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 251016678}
+    m_Modifications:
+    - target: {fileID: 1448958580357519233, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.1690001
+      objectReference: {fileID: 0}
+    - target: {fileID: 1448958580357519233, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1448958580357519233, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.9050002
+      objectReference: {fileID: 0}
+    - target: {fileID: 1448958580357519233, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1448958580357519233, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1448958580357519233, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1448958580357519233, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1448958580357519233, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1448958580357519233, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1448958580357519233, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313051783412403906, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+      propertyPath: m_Name
+      value: UpdatedChess
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+--- !u!4 &601854244 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1448958580357519233, guid: 6ee9ce24bccc3bc42a202aa9ad7f900b, type: 3}
+  m_PrefabInstance: {fileID: 601854243}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &603641761
 GameObject:
@@ -30739,6 +30833,7 @@ Transform:
   - {fileID: 559212108}
   - {fileID: 1619066543}
   - {fileID: 2129296310}
+  - {fileID: 251016678}
   - {fileID: 865576114}
   - {fileID: 1199715898}
   - {fileID: 492695849}
@@ -31007,6 +31102,10 @@ PrefabInstance:
     - target: {fileID: 1941489643944076041, guid: 6e783a589891ee1408b2d52fca52650a, type: 3}
       propertyPath: m_Name
       value: ChessPuzzle
+      objectReference: {fileID: 0}
+    - target: {fileID: 1941489643944076041, guid: 6e783a589891ee1408b2d52fca52650a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8356810868475764256, guid: 6e783a589891ee1408b2d52fca52650a, type: 3}
       propertyPath: m_LocalPosition.x
