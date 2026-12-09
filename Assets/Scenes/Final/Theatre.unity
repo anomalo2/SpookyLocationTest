@@ -708,6 +708,17 @@ Transform:
   - {fileID: 991427202}
   m_Father: {fileID: 2117294894}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &156893665 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1261468207727002293, guid: 9b1643c14b1d1b745a6af18bb8ff173e, type: 3}
+  m_PrefabInstance: {fileID: 830903847}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 991ffb0ad81b01d4280cf17391f20449, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BackgroundMusic
 --- !u!1 &197666225
 GameObject:
   m_ObjectHideFlags: 0
@@ -2104,6 +2115,18 @@ PrefabInstance:
     m_TransformParent: {fileID: 2117294894}
     m_Modifications:
     - target: {fileID: 327905223369417538, guid: 4325319281245f742b9b952082ad76c5, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.125
+      objectReference: {fileID: 0}
+    - target: {fileID: 327905223369417538, guid: 4325319281245f742b9b952082ad76c5, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.125
+      objectReference: {fileID: 0}
+    - target: {fileID: 327905223369417538, guid: 4325319281245f742b9b952082ad76c5, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.125
+      objectReference: {fileID: 0}
+    - target: {fileID: 327905223369417538, guid: 4325319281245f742b9b952082ad76c5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.683458
       objectReference: {fileID: 0}
@@ -2143,6 +2166,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 327905223369417538, guid: 4325319281245f742b9b952082ad76c5, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1524431561918170348, guid: 4325319281245f742b9b952082ad76c5, type: 3}
+      propertyPath: musicPlayer
+      value: 
+      objectReference: {fileID: 156893665}
     - target: {fileID: 7311825031014776909, guid: 4325319281245f742b9b952082ad76c5, type: 3}
       propertyPath: m_Name
       value: Piano Puzzle

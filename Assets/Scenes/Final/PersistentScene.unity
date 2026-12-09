@@ -1021,6 +1021,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: XR Origin Final
       objectReference: {fileID: 0}
+    - target: {fileID: 1458139542510935499, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+      propertyPath: m_PhysicsTriggerInteraction
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3827971057163713408, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -1065,6 +1069,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 52ee95879595c464eaaf469dc54aabab, type: 2}
+    - target: {fileID: 6904116178791843046, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+      propertyPath: m_PhysicsTriggerInteraction
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 7231346771663595776, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.322
@@ -1080,10 +1088,6 @@ PrefabInstance:
     - target: {fileID: 7231346771663595776, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
       value: 90
-      objectReference: {fileID: 0}
-    - target: {fileID: 6904116178791843046, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
-      propertyPath: m_PhysicsTriggerInteraction
-      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8236064404429295616, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
       propertyPath: m_Volume

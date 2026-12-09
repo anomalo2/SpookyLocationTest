@@ -20,14 +20,14 @@ public class SymbolHandler : MonoBehaviour
     { 
         if (conductor.hide() == true) 
         { 
-            Vector3 hidePos = new Vector3(transform.position.x, transform.position.y, 0.0f);
-            transform.position = Vector3.MoveTowards(transform.position, hidePos, 0.45f * Time.deltaTime);
+            Vector3 hidePos = new Vector3(transform.localPosition.x, transform.localPosition.y, 0.0f);
+            transform.localPosition = Vector3.MoveTowards(transform.localPosition, hidePos, 0.45f * Time.deltaTime);
         }
 
         else 
         {  
-            Vector3 showPos = new Vector3(transform.position.x, transform.position.y, 0.175f);
-            transform.position = Vector3.MoveTowards(transform.position, showPos, 0.75f * Time.deltaTime);
+            Vector3 showPos = new Vector3(transform.localPosition.x, transform.localPosition.y, 0.175f);
+            transform.localPosition = Vector3.MoveTowards(transform.localPosition, showPos, 0.75f * Time.deltaTime);
         }
     }
 
