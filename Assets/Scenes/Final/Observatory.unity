@@ -8757,7 +8757,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 090e71e25f76819449444d27f9f20bef, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LittleHandHandler
+  lockSFX: {fileID: 0}
   lunarClock: {fileID: 1418063545}
+  slowDownAngle: 45
+  maxSpeed: 70
+  reached: 0
 --- !u!1001 &385742367
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -19956,6 +19960,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ce80f547fb6d7f74e8f72f0cea69bc06, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BigHandHandler
+  lockSFX: {fileID: 0}
   lunarClock: {fileID: 1418063545}
   plate: {fileID: 1908326888}
   player: {fileID: 0}
@@ -33268,9 +33273,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1da1568d86e003a4ab045378741905ed, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClockPuzzle
-  chime: {fileID: 8300000, guid: eaa41875634160b40bd74e067019b4d3, type: 3}
+  chimes: []
   littleHand: {fileID: 382582391}
   bigHand: {fileID: 888914743}
+  audioSource: {fileID: 0}
   currentPhase: 0
   haltHands: 0
 --- !u!82 &1418063546
