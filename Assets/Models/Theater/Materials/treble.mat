@@ -48,7 +48,7 @@ Material:
     - _Smoothness: 0.74
     - _SpecularStrength: 1
     m_Colors:
-    - _Color: {r: 1, g: 0.121841826, b: 0, a: 1}
+    - _Color: {r: 0.02641511, g: 0.02641511, b: 0.02641511, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &879425956195639681
