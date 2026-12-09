@@ -133,34 +133,36 @@ public class MusicPuzzle : MonoBehaviour
 
     void Notate(int total, int place, Pitch pitch)
     {
-        Vector3 pos = new Vector3(0f, 0f, 0f);
+        Vector3 pos = new Vector3(0f, 0f, 0.175f);
 
-        // Determine Y
+    // Determine Y
+    pos.y = note_positions[(int)pitch.note];
 
-        pos.y = note_positions[(int)pitch.note];
+    if ((pitch.octave == 3) && ((int)pitch.note >= 4)) { pos.y -= 0.35f; } 
+    else if ((pitch.octave == 4) && (pitch.note == Note.B)) { pos.y += 0.35f; } 
+    else if ((pitch.octave == 5) && (pitch.note == Note.C)) { pos.y += 0.35f; } 
 
-        if ((pitch.octave == 3) && ((int)pitch.note >= 4)) { pos.y -= 0.35f; } 
-        else if ((pitch.octave == 4) && (pitch.note == Note.B)) { pos.y += 0.35f; } 
-        else if ((pitch.octave == 5) && (pitch.note == Note.C)) { pos.y += 0.35f; } 
+    // Determine X
+    if (place == 1) 
+    { 
+        rhythm_positions.Clear();
 
-        // Determine X
+        if (total == 4) { rhythm_positions = new List<float> { 0.5f, 0.2f, -0.2f, -0.5f }; }
+        else if (total == 6) { rhythm_positions = new List<float> { 0.65f, 0.425f, 0.2f, -0.2f, -0.425f, -0.65f }; }
+        else if (total == 7) { rhythm_positions = new List<float> { 0.65f, 0.425f, 0.2f, 0f, -0.2f, -0.425f, -0.65f }; }
+    }
 
-        if (place == 1) 
-        { 
-            rhythm_positions.Clear();
+    pos.x = rhythm_positions[place - 1];
 
-            if (total == 4) { rhythm_positions = new List<float> { 0.5f, 0.2f, -0.2f, -0.5f }; }
+    // 1. Instantiate as a child of this transform (pass `transform` as the parent)
+    GameObject symbolNote = Instantiate(SymbolPrefab, transform);
 
-            else if (total == 6) { rhythm_positions = new List<float> { 0.65f, 0.425f, 0.2f, -0.2f, -0.425f, -0.65f }; }
+    // 2. Apply position and rotation in LOCAL space
+    symbolNote.transform.localPosition = pos;
+    symbolNote.transform.localRotation = Quaternion.identity;
 
-            else if (total == 7) { rhythm_positions = new List<float> { 0.65f, 0.425f, 0.2f, 0f, -0.2f, -0.425f, -0.65f }; }
-        }
-
-        pos.x = rhythm_positions[place - 1];
-
-        GameObject symbolNote = Instantiate(SymbolPrefab, pos, Quaternion.Euler(0f, 0f, 0f));
-        symbols.Add(symbolNote.GetComponent<SymbolHandler>());
-        symbols[place - 1].Initialize(place, pitch.note, pitch.accidental, this);
+    symbols.Add(symbolNote.GetComponent<SymbolHandler>());
+    symbols[place - 1].Initialize(place, pitch.note, pitch.accidental, this);
     }
 
     public IEnumerator ResetNotation(string action)
@@ -236,7 +238,7 @@ public class MusicPuzzle : MonoBehaviour
     {
         phantom.Notify("interacted");
         
-        if (checkPitch(pitch, cursor) == true && (phantom.transform.rotation.eulerAngles.y >= 180f))
+        if (checkPitch(pitch, cursor) == true && (phantom.transform.localRotation.eulerAngles.y >= 180f))
         {
             symbols[cursor].Check();
 

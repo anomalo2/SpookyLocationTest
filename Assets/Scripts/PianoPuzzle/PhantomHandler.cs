@@ -46,23 +46,23 @@ public class PhantomHandler : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (conductor.start == true) { transform.position = new Vector3(0.0f, 1.4f, 0.3f); }
+        if (conductor.start == true) { transform.localPosition = new Vector3(0.0f, 1.4f, 0.3f); }
 
         float angle = 0f;
 
         if (played == false && monitor == false)
         {
-            transform.rotation = Quaternion.RotateTowards(transform.rotation, Quaternion.Euler(0f, 180f, angle), 270f * Time.deltaTime);
+            transform.localRotation = Quaternion.RotateTowards(transform.localRotation, Quaternion.Euler(0f, 180f, angle), 270f * Time.deltaTime);
         }
 
         else
         {
-            if (isSinging == false) { transform.rotation = Quaternion.RotateTowards(transform.rotation, Quaternion.Euler(0f, 0f, angle), 225f * Time.deltaTime); }
+            if (isSinging == false) { transform.localRotation = Quaternion.RotateTowards(transform.localRotation, Quaternion.Euler(0f, 0f, angle), 225f * Time.deltaTime); }
 
             else 
             {
-                if (nod == true ) { transform.rotation = Quaternion.RotateTowards(transform.rotation, Quaternion.Euler(0f, 0f, -10f), UnityEngine.Random.Range(90f, 180f) * Time.deltaTime); }
-                else { transform.rotation = Quaternion.RotateTowards(transform.rotation, Quaternion.Euler(0f, 0f, 10f), UnityEngine.Random.Range(90f, 180f) * Time.deltaTime); }
+                if (nod == true ) { transform.localRotation = Quaternion.RotateTowards(transform.localRotation, Quaternion.Euler(0f, 0f, -10f), UnityEngine.Random.Range(90f, 180f) * Time.deltaTime); }
+                else { transform.localRotation = Quaternion.RotateTowards(transform.localRotation, Quaternion.Euler(0f, 0f, 10f), UnityEngine.Random.Range(90f, 180f) * Time.deltaTime); }
             }
         }
 
@@ -70,7 +70,7 @@ public class PhantomHandler : MonoBehaviour
         { 
             float speed = 30f; 
             angle = Mathf.Sin(Time.time * speed) * 12.5f;
-            transform.rotation = Quaternion.Euler(0f, transform.rotation.eulerAngles.y, angle);
+            transform.localRotation = Quaternion.Euler(0f, transform.localRotation.eulerAngles.y, angle);
             if (conductor.phrase < 5) { frustration -= 0.125f; }
         }
     }
@@ -164,7 +164,7 @@ public class PhantomHandler : MonoBehaviour
 
         else 
         { 
-            if (monitor == true && (transform.rotation.eulerAngles.y <= 0f))
+            if (monitor == true && (transform.localRotation.eulerAngles.y <= 0f))
             {
                 Mock();
                 //conductor.StartCoroutine(conductor.ResetNotation("reset"));
@@ -203,7 +203,7 @@ public class PhantomHandler : MonoBehaviour
 
         while (played == false)
         {   
-            while (transform.rotation.eulerAngles.y >= 180f) 
+            while (transform.localRotation.eulerAngles.y >= 180f) 
             {
                 countdown--; 
                 yield return new WaitForSeconds(waitTime);
