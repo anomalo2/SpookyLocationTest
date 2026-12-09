@@ -35,11 +35,11 @@ Material:
     - _AlphaClip: 1
     - _AlphaToMask: 1
     - _AmbientStrength: 1
-    - _EdgeDiffuse: 0.266
+    - _EdgeDiffuse: 0.385
     - _EdgeDistanceAttenuation: 0.09
     - _EdgeRim: 0.495
     - _EdgeRimOffset: 0.649
-    - _EdgeShadowAttenuation: 0.466
+    - _EdgeShadowAttenuation: 0.356
     - _EdgeSpecular: 0.299
     - _EdgeSpecularOffset: 0.118
     - _QueueControl: 0
