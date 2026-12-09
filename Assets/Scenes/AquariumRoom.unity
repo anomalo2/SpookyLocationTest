@@ -3316,80 +3316,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2774220344278030320, guid: 405c810084d25514d9c707e9d485f680, type: 3}
   m_PrefabInstance: {fileID: 1654905277}
   m_PrefabAsset: {fileID: 0}
---- !u!1001 &572664615
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 610684040}
-    m_Modifications:
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.8
-      objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.8
-      objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 0.8
-      objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.83762
-      objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -2.08376
-      objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 8.5485
-      objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: -180
-      objectReference: {fileID: 0}
-    - target: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4726762790058268938, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
-      propertyPath: m_Name
-      value: Octopainter Animatronic
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
---- !u!4 &572664616 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 4538706005415096865, guid: e58ca212ad4ec2447849103be328f9ed, type: 3}
-  m_PrefabInstance: {fileID: 572664615}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &573030776
 GameObject:
   m_ObjectHideFlags: 0
@@ -3564,7 +3490,7 @@ Transform:
   - {fileID: 1299743356}
   - {fileID: 814187798}
   - {fileID: 1130080799}
-  - {fileID: 572664616}
+  - {fileID: 1796013083}
   - {fileID: 1475551740}
   - {fileID: 1462548382}
   - {fileID: 2103376542}
@@ -12154,6 +12080,80 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 278435704}
   m_SourcePrefab: {fileID: -5645937942226959685, guid: 707b01378f48c1040b4ae85e1c18403c, type: 3}
+--- !u!1001 &1796013082
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 610684040}
+    m_Modifications:
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.83762
+      objectReference: {fileID: 0}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.08376
+      objectReference: {fileID: 0}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 8.5485
+      objectReference: {fileID: 0}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.00000004371139
+      objectReference: {fileID: 0}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2413102592804934513, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
+      propertyPath: m_Name
+      value: Octopainter Animatronic
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
+--- !u!4 &1796013083 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
+  m_PrefabInstance: {fileID: 1796013082}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1822718103 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: 910b72bdf566ccf449abb4b7f06611a2, type: 3}
