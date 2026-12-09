@@ -1,9 +1,18 @@
 using UnityEngine;
+using UnityEngine.XR.Interaction.Toolkit;
+using UnityEngine.XR.Interaction.Toolkit.Interactors;
 
 public class HubManager : MonoBehaviour
 {
     public GameObject PlayerPiece;
+    public XRSocketInteractor CuratorSocket;
+    public GameObject CuratorVisual;
+    public Material Unlocked;
 
+    public static HubManager Instance { get; private set; }
+
+    void OnEnable() => Instance = this;
+    void OnDisable() { if (Instance == this) Instance = null; }
     public void LoadAquarium()
     {
         SceneController.instance
@@ -67,5 +76,12 @@ public class HubManager : MonoBehaviour
             .withOverlay()
             .WithClearUnusedAssets()
             .Perform();
+    }
+
+    public void UnlockCurator()
+    {
+        CuratorVisual.GetComponent<Renderer>().material = Unlocked;
+        CuratorSocket.enabled = true;
+
     }
 }
