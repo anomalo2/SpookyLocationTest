@@ -73,6 +73,19 @@ public class CastlingPuzzle : MonoBehaviour
         // Allow the king's socket interaction to finish.
         yield return new WaitForEndOfFrame();
 
+        // Automatically retrieve the Interaction Manager.
+        if (interactionManager == null && g1Socket != null)
+        {
+            interactionManager = g1Socket.interactionManager;
+
+            if (interactionManager != null)
+            {
+                Debug.Log(
+                    "CastlingPuzzle: Interaction Manager automatically assigned."
+                );
+            }
+        }
+
         if (whiteRook == null ||
             h1Socket == null ||
             f1Socket == null ||
@@ -109,12 +122,10 @@ public class CastlingPuzzle : MonoBehaviour
             Debug.LogWarning(
                 "Cannot castle: the rook is not on H1."
             );
-        
+
             processing = false;
             yield break;
         }
-
-
 
         Debug.Log("Starting automatic castling.");
 
@@ -201,7 +212,18 @@ public class CastlingPuzzle : MonoBehaviour
             g1Socket.firstInteractableSelected ==
                 (IXRSelectInteractable)whiteKing)
         {
-            musicPlayer.SwitchTrack();
+            // Preserve background music functionality.
+            if (musicPlayer != null)
+            {
+                musicPlayer.SwitchTrack();
+            }
+            else
+            {
+                Debug.LogWarning(
+                    "CastlingPuzzle: Music Player is not assigned."
+                );
+            }
+
             puzzleSolved = true;
 
             Debug.Log("Rook successfully attached to f1!");
@@ -223,3 +245,4 @@ public class CastlingPuzzle : MonoBehaviour
         processing = false;
     }
 }
+
