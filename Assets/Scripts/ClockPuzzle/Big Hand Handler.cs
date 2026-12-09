@@ -2,21 +2,25 @@ using UnityEngine;
 
 public class BigHandHandler : MonoBehaviour
 {
+    [SerializeField] private AudioClip lockSFX;
+
     [SerializeField] private ClockPuzzle lunarClock;
     [SerializeField] private GameObject plate;
     [SerializeField] private GameObject player;
+    private AudioSource audioSource;
 
     [SerializeField] private float zOffset = 3;
     public float targetDirection = 0f;
 
     public float currentAngle = 0f;
-    public bool paused = false;
+    public bool paused = true;
     private bool reached = false;
     private bool returned = true;
 
     void Awake()
     {
-
+        audioSource = GetComponent<AudioSource>();
+        paused = true;
     }
 
     void Update()
@@ -29,9 +33,14 @@ public class BigHandHandler : MonoBehaviour
         {
             if (returned == false)
             {
-                if ((player.transform.position.z <= 0.345) && (player.transform.position.z >= -0.345)) { returned = true; }
+                if ((player.transform.position.z <= 0.55) && (player.transform.position.z >= -0.55)) { returned = true; }
 
                 else { return; }
+            }
+
+            if (audioSource.isPlaying == false)
+            {
+                audioSource.Play();
             }
 
             float distance = Mathf.Abs(player.transform.position.z - plate.transform.position.z);
@@ -48,15 +57,26 @@ public class BigHandHandler : MonoBehaviour
             transform.rotation = Quaternion.Euler(0f, currentAngle, 0f);
 
 
-            if ((currentAngle >= 360f)) { Rotated(direction); } 
+            if ((currentAngle >= 360f)) 
+            {
+                audioSource.Stop();  
+                Rotated(direction); 
+            } 
 
-            else if ((currentAngle <= -360f)) { Rotated(direction); }
+            else if ((currentAngle <= -360f)) 
+            { 
+                audioSource.Stop(); 
+                Rotated(direction); 
+            }
 
 
-            if ((currentAngle <= 0.15f) && (currentAngle >= -0.15f))
+            if ((currentAngle <= 0.25f) && (currentAngle >= -0.25f))
             {
                 if (reached == true)
                 {
+                    audioSource.Stop();
+                    audioSource.PlayOneShot(lockSFX);
+
                     paused = true; 
                     returned = false;
                     lunarClock.ReachedPhase();
@@ -67,6 +87,11 @@ public class BigHandHandler : MonoBehaviour
 
     void Rotated(float currentDirection)
     {
+        if (reached == false) 
+        { 
+            lunarClock.audioSource.PlayOneShot(lockSFX);
+        }
+
         if (currentDirection == targetDirection)
         {
             paused = true; 
