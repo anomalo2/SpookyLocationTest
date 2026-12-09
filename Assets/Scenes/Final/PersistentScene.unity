@@ -536,6 +536,50 @@ Transform:
   - {fileID: 656918224}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1026392761
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1026392763}
+  - component: {fileID: 1026392762}
+  m_Layer: 0
+  m_Name: UnlockCurator
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1026392762
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1026392761}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d132aa1c2a71e1469d4dd6fc602c911, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+--- !u!4 &1026392763
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1026392761}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.14589, y: -0, z: 2.42335}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1096802634
 GameObject:
   m_ObjectHideFlags: 0
@@ -1214,19 +1258,70 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 9144735360033112263, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+    - {fileID: 6408415960544809832, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+    - {fileID: 4145475758469853203, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+    - {fileID: 3827971057163713408, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 3323437093624498058, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1751693064}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8259108618038703208, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2120349286}
   m_SourcePrefab: {fileID: 100100000, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
 --- !u!4 &2120349282 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3323437093624498058, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
   m_PrefabInstance: {fileID: 2120349281}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2120349283 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8259108618038703208, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+  m_PrefabInstance: {fileID: 2120349281}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2120349284 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3426296675855439949, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+  m_PrefabInstance: {fileID: 2120349281}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22b3256612e8a2c498a346f4cb0cd00d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inventory
+--- !u!114 &2120349285 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5011582360034594960, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+  m_PrefabInstance: {fileID: 2120349281}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60523e0647cc6ab43acc73cb266a32a7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactors.XRSocketInteractor
+--- !u!114 &2120349286
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2120349283}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b2a01b8cfdd22049952b1bc5b9b2882, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Coin
+  homeSocket: {fileID: 2120349285}
+  floorLayers:
+    serializedVersion: 2
+    m_Bits: 256
+  inventory: {fileID: 2120349284}
 --- !u!1 &2133296412
 GameObject:
   m_ObjectHideFlags: 0
@@ -1282,3 +1377,4 @@ SceneRoots:
   - {fileID: 276632413}
   - {fileID: 2120349281}
   - {fileID: 775849055}
+  - {fileID: 1026392763}

@@ -13,6 +13,10 @@ public class Inventory : MonoBehaviour
     private bool hasClosed;
     private bool hasOpened;
 
+    public bool IsVisible { get; private set; }
+
+    public void RefreshVisibility() => SetVisible(IsVisible);
+
     public void OnCloseFistUp()
     {
         Debug.Log("Closed");
