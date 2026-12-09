@@ -30,7 +30,10 @@ public class BackgroundMusic : MonoBehaviour
         {
             audioSource.volume -= 0.05f;
 
-            if (audioSource.volume <= 0f) { audioSource.Stop(); }
+            if (audioSource.volume <= 0f) 
+            {
+                audioSource.Stop(); 
+            }
             if (turnOff == true) { return; }
         }
 
@@ -45,6 +48,7 @@ public class BackgroundMusic : MonoBehaviour
             {
                 audioSource.clip = version2;
                 fade = 1;
+                audioSource.Play();
             }
         }
     }

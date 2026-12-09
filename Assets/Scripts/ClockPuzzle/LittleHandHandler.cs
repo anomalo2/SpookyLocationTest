@@ -10,7 +10,7 @@ public class LittleHandHandler : MonoBehaviour
     private float[] targetDegrees = {-360f, -45.0f, -90.0f, -135.0f, 180.0f, 135.0f, 90.0f, 45.0f};
     private float currentAngle = 0f;
     public float slowDownAngle = 45f;
-    public float maxSpeed = 70f;
+    public float maxSpeed = 75.5f;
 
     float direction = 0f;
 
