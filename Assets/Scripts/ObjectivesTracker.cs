@@ -5,7 +5,7 @@ using System.Collections.Generic;
 
 public class ObjectivesTracker : MonoBehaviour
 {
-    public const int ObjectiveCount = 5;
+    public const int ObjectiveCount = 4;
 
     [Header("UI References")]
     public TMP_Text objectivesText;
