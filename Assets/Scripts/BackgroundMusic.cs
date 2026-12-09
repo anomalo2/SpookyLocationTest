@@ -9,6 +9,7 @@ public class BackgroundMusic : MonoBehaviour
     private AudioSource audioSource;
     private int fade = 1;
     private bool change = false;
+    public bool turnOff = false;
 
     void Awake()
     {
@@ -34,16 +35,17 @@ public class BackgroundMusic : MonoBehaviour
             }
         }
 
-        if ((fade == 1) && (audioSource.volume < musicVolume))
-        {
-            audioSource.volume += 0.05f;
-        }
-
-        else if ((fade == 0) && (audioSource.volume > 0f))
+        if ((fade == 0) && (audioSource.volume > 0f))
         {
             audioSource.volume -= 0.05f;
 
             if (audioSource.volume <= 0f) { audioSource.Stop(); }
+            if (turnOff == true) { return; }
+        }
+
+        else if ((fade == 1) && (audioSource.volume < musicVolume))
+        {
+            audioSource.volume += 0.05f;
         }
 
         if (change == true)
