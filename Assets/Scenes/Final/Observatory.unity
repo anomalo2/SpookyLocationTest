@@ -50691,7 +50691,6 @@ GameObject:
   - component: {fileID: 543450653164484362}
   - component: {fileID: 3469287836947953839}
   - component: {fileID: 1711813856173313125}
-  - component: {fileID: 3469287836947953840}
   m_Layer: 0
   m_Name: ObservatoryWithFrame
   m_TagString: Untagged
@@ -50779,6 +50778,10 @@ PrefabInstance:
     - target: {fileID: 2923387276879015640, guid: 9b1643c14b1d1b745a6af18bb8ff173e, type: 3}
       propertyPath: Priority
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2923387276879015640, guid: 9b1643c14b1d1b745a6af18bb8ff173e, type: 3}
+      propertyPath: m_Volume
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2923387276879015640, guid: 9b1643c14b1d1b745a6af18bb8ff173e, type: 3}
       propertyPath: m_Resource

@@ -14489,11 +14489,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
   m_PrefabInstance: {fileID: 2087799650}
   m_PrefabAsset: {fileID: 0}
---- !u!82 &2087799652 stripped
-AudioSource:
-  m_CorrespondingSourceObject: {fileID: 6403868073000124678, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
-  m_PrefabInstance: {fileID: 2087799650}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2103376538
 GameObject:
   m_ObjectHideFlags: 0
@@ -14909,11 +14904,15 @@ PrefabInstance:
     - target: {fileID: 1261468207727002293, guid: 9b1643c14b1d1b745a6af18bb8ff173e, type: 3}
       propertyPath: playable
       value: 
-      objectReference: {fileID: 2087799652}
+      objectReference: {fileID: 0}
     - target: {fileID: 1261468207727002293, guid: 9b1643c14b1d1b745a6af18bb8ff173e, type: 3}
       propertyPath: version2
       value: 
       objectReference: {fileID: 8300000, guid: b7694951be95c04438cbb7e3197f94c6, type: 3}
+    - target: {fileID: 1261468207727002293, guid: 9b1643c14b1d1b745a6af18bb8ff173e, type: 3}
+      propertyPath: musicVolume
+      value: 0.9
+      objectReference: {fileID: 0}
     - target: {fileID: 2512539208936916740, guid: 9b1643c14b1d1b745a6af18bb8ff173e, type: 3}
       propertyPath: m_Name
       value: MusicPlayer
