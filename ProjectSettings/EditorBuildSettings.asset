@@ -18,17 +18,38 @@ EditorBuildSettings:
     path: Assets/Scenes/Piano Test.unity
     guid: 9c9703f0a6b51ff4dba384512d8393ec
   - enabled: 0
+    path: Assets/Scenes/ObservatoryRoom.unity
+    guid: 5ea113e5215df4442812849fc1b6a1b9
+  - enabled: 0
     path: Assets/Scenes/CuratorRoom.unity
     guid: 0ead03613822aa948b9154cd13b42f65
   - enabled: 1
-    path: Assets/Scenes/PersistentScene.unity
+    path: Assets/Scenes/Final/PersistentScene.unity
     guid: 0adf79101be2cc1448104f93a114b8c0
   - enabled: 1
-    path: Assets/Scenes/MainMenu.unity
+    path: Assets/Scenes/Final/MainMenu.unity
     guid: e7c793affac95734097fc99c7b99f240
   - enabled: 1
-    path: Assets/Scenes/Hub.unity
-    guid: 256800a51d954fa40a55ba81bffb2c8f
+    path: Assets/Scenes/Final/Hub.unity
+    guid: 9092ac0a13cdd354b9bca49cdac2d332
+  - enabled: 1
+    path: Assets/Scenes/Final/Aquarium.unity
+    guid: 9fe16f39abd0f694f9bf3055ea2d7ce6
+  - enabled: 1
+    path: Assets/Scenes/Final/Curator.unity
+    guid: 2e826ef06fbad3a42950fe9364a422eb
+  - enabled: 1
+    path: Assets/Scenes/Final/FossilRoom.unity
+    guid: 09d7e8ecce09316478181f7fa0e7529b
+  - enabled: 1
+    path: Assets/Scenes/Final/Garden.unity
+    guid: 8fa13e4cc1fec6b49853afdc47fca0d1
+  - enabled: 1
+    path: Assets/Scenes/Final/Observatory.unity
+    guid: 11a0cb846669a6f4bb0baad6907fe8f1
+  - enabled: 1
+    path: Assets/Scenes/Final/Theatre.unity
+    guid: 4564c16ed504bdf4abada11bfed3dafe
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 95f5c9577ad6dee4eb5e634cb552457a, type: 2}
