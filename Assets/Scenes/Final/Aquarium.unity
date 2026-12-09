@@ -307,12 +307,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 15
-  floor: -15
-  width: 1
+  ceiling: 7
+  floor: -7
+  width: 0.3
   speed: 0.3
   up: 1
-  direction: 1
+  direction: 2
 --- !u!4 &77308958 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: 707b01378f48c1040b4ae85e1c18403c, type: 3}
@@ -743,12 +743,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 8
-  floor: -8
-  width: 1
+  ceiling: 2
+  floor: -2
+  width: 0.25
   speed: 0.4
   up: 0
-  direction: 1
+  direction: 2
 --- !u!4 &152761650 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: ca26050f35700864881401c522b4a6d0, type: 3}
@@ -1050,7 +1050,7 @@ Transform:
   m_GameObject: {fileID: 220750289}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 2.83, z: 4.11}
+  m_LocalPosition: {x: 0, y: 2.83, z: 2.68}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1417,12 +1417,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 1
-  floor: -17
-  width: 1
+  ceiling: 3
+  floor: -8
+  width: 0.3
   speed: 0.3
   up: 1
-  direction: 2
+  direction: 1
 --- !u!4 &236852840 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: 707b01378f48c1040b4ae85e1c18403c, type: 3}
@@ -1604,12 +1604,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 15
-  floor: 7
-  width: 0.5
+  ceiling: 3
+  floor: -8
+  width: 0.2
   speed: 0.3
   up: 1
-  direction: 2
+  direction: 1
 --- !u!4 &278435706 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: 707b01378f48c1040b4ae85e1c18403c, type: 3}
@@ -2052,12 +2052,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 15
-  floor: -15
-  width: 2
+  ceiling: 7
+  floor: -7
+  width: 0.7
   speed: 0.6
   up: 1
-  direction: 1
+  direction: 2
 --- !u!4 &418917913 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: 707b01378f48c1040b4ae85e1c18403c, type: 3}
@@ -2216,11 +2216,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8897093224900880590, guid: 707b01378f48c1040b4ae85e1c18403c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -9.110001
+      value: -9.06
       objectReference: {fileID: 0}
     - target: {fileID: 8897093224900880590, guid: 707b01378f48c1040b4ae85e1c18403c, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.86602116
+      value: -0.87
       objectReference: {fileID: 0}
     - target: {fileID: 8897093224900880590, guid: 707b01378f48c1040b4ae85e1c18403c, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2359,12 +2359,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 8
-  floor: -8
-  width: 1
+  ceiling: 2
+  floor: -2
+  width: 0.25
   speed: 0.4
   up: 1
-  direction: 1
+  direction: 2
 --- !u!4 &430808862 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: ca26050f35700864881401c522b4a6d0, type: 3}
@@ -2732,12 +2732,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 8
-  floor: -8
-  width: 2
+  ceiling: 2
+  floor: -2
+  width: 0.5
   speed: 0.6
   up: 0
-  direction: 1
+  direction: 2
 --- !u!4 &512808694 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: dda77108af3b4c94680c3a977b746784, type: 3}
@@ -3450,12 +3450,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 1
-  floor: -17
-  width: 2
+  ceiling: 3
+  floor: -8
+  width: 0.7
   speed: 0.4
   up: 1
-  direction: 2
+  direction: 1
 --- !u!4 &586720983 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: 707b01378f48c1040b4ae85e1c18403c, type: 3}
@@ -3722,12 +3722,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 8
-  floor: -8
-  width: 1
+  ceiling: 2
+  floor: -2
+  width: 0.25
   speed: 0.4
   up: 1
-  direction: 1
+  direction: 2
 --- !u!4 &677630570 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: dda77108af3b4c94680c3a977b746784, type: 3}
@@ -4481,6 +4481,133 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 767450372}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &772312331
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 772312332}
+  - component: {fileID: 772312334}
+  - component: {fileID: 772312333}
+  m_Layer: 0
+  m_Name: Spot Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &772312332
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 772312331}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 7.72, z: 0.0000005960464}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2087799651}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
+--- !u!114 &772312333
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 772312331}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &772312334
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 772312331}
+  m_Enabled: 1
+  serializedVersion: 12
+  m_Type: 0
+  m_Color: {r: 0.9245283, g: 0.9245283, b: 0.9245283, a: 1}
+  m_Intensity: 50
+  m_Range: 10
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 0
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
 --- !u!4 &779603491 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: 910b72bdf566ccf449abb4b7f06611a2, type: 3}
@@ -4811,12 +4938,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 1
-  floor: -17
-  width: 2
+  ceiling: 3
+  floor: -8
+  width: 0.7
   speed: 0.6
   up: 1
-  direction: 2
+  direction: 1
 --- !u!4 &814887446 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: 707b01378f48c1040b4ae85e1c18403c, type: 3}
@@ -4919,12 +5046,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 1
-  floor: -17
-  width: 1
+  ceiling: 3
+  floor: -8
+  width: 0.3
   speed: 0.5
   up: 0
-  direction: 2
+  direction: 1
 --- !u!4 &845211969 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: 707b01378f48c1040b4ae85e1c18403c, type: 3}
@@ -5308,12 +5435,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 8
-  floor: -8
-  width: 1
+  ceiling: 2
+  floor: -2
+  width: 0.25
   speed: 0.6
   up: 0
-  direction: 1
+  direction: 2
 --- !u!4 &892989453 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: ca26050f35700864881401c522b4a6d0, type: 3}
@@ -6024,12 +6151,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 15
-  floor: -15
-  width: 0.4
+  ceiling: 7
+  floor: -7
+  width: 0.15
   speed: 0.3
   up: 1
-  direction: 1
+  direction: 2
 --- !u!4 &1000675830 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: 707b01378f48c1040b4ae85e1c18403c, type: 3}
@@ -6803,12 +6930,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 15
-  floor: -15
-  width: 2
+  ceiling: 7
+  floor: -7
+  width: 0.7
   speed: 0.5
   up: 0
-  direction: 1
+  direction: 2
 --- !u!4 &1083954471 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: 707b01378f48c1040b4ae85e1c18403c, type: 3}
@@ -7279,12 +7406,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 15
-  floor: -15
-  width: 2
+  ceiling: 7
+  floor: -7
+  width: 0.7
   speed: 0.5
   up: 0
-  direction: 1
+  direction: 2
 --- !u!4 &1147717255 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: 707b01378f48c1040b4ae85e1c18403c, type: 3}
@@ -7514,12 +7641,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 8
-  floor: -8
-  width: 2
+  ceiling: 2
+  floor: -2
+  width: 0.5
   speed: 0.6
   up: 0
-  direction: 1
+  direction: 2
 --- !u!4 &1199537184 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: ca26050f35700864881401c522b4a6d0, type: 3}
@@ -7884,12 +8011,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 15
-  floor: -15
-  width: 1
+  ceiling: 7
+  floor: -7
+  width: 0.3
   speed: 0.4
   up: 0
-  direction: 1
+  direction: 2
 --- !u!4 &1267537255 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: 707b01378f48c1040b4ae85e1c18403c, type: 3}
@@ -8490,12 +8617,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 8
-  floor: -8
-  width: 2
+  ceiling: 2
+  floor: -2
+  width: 0.5
   speed: 0.5
   up: 0
-  direction: 1
+  direction: 2
 --- !u!4 &1337494841 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: dda77108af3b4c94680c3a977b746784, type: 3}
@@ -8978,12 +9105,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 15
-  floor: -15
-  width: 1
+  ceiling: 7
+  floor: -7
+  width: 0.3
   speed: 0.6
   up: 0
-  direction: 1
+  direction: 2
 --- !u!4 &1411584749 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: 707b01378f48c1040b4ae85e1c18403c, type: 3}
@@ -10031,12 +10158,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 8
-  floor: -8
-  width: 2
+  ceiling: 2
+  floor: -2
+  width: 0.5
   speed: 0.5
   up: 1
-  direction: 1
+  direction: 2
 --- !u!4 &1507054429 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: ca26050f35700864881401c522b4a6d0, type: 3}
@@ -10103,133 +10230,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: -5645937942226959685, guid: 18f9fc018c2fbd040bfbbbdb47652071, type: 3}
---- !u!1 &1528757567
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1528757568}
-  - component: {fileID: 1528757570}
-  - component: {fileID: 1528757569}
-  m_Layer: 0
-  m_Name: Point Light
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1528757568
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1528757567}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 2087799651}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1528757569
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1528757567}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
-  m_UsePipelineSettings: 1
-  m_AdditionalLightsShadowResolutionTier: 2
-  m_CustomShadowLayers: 0
-  m_LightCookieSize: {x: 1, y: 1}
-  m_LightCookieOffset: {x: 0, y: 0}
-  m_SoftShadowQuality: 0
-  m_RenderingLayersMask:
-    serializedVersion: 0
-    m_Bits: 1
-  m_ShadowRenderingLayersMask:
-    serializedVersion: 0
-    m_Bits: 1
-  m_Version: 4
-  m_LightLayerMask: 1
-  m_ShadowLayerMask: 1
-  m_RenderingLayers: 1
-  m_ShadowRenderingLayers: 1
---- !u!108 &1528757570
-Light:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1528757567}
-  m_Enabled: 1
-  serializedVersion: 12
-  m_Type: 2
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 5
-  m_Range: 10
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
-  m_CookieSize2D: {x: 0.5, y: 0.5}
-  m_Shadows:
-    m_Type: 0
-    m_Resolution: -1
-    m_CustomResolution: -1
-    m_Strength: 1
-    m_Bias: 0.05
-    m_NormalBias: 0.4
-    m_NearPlane: 0.2
-    m_CullingMatrixOverride:
-      e00: 1
-      e01: 0
-      e02: 0
-      e03: 0
-      e10: 0
-      e11: 1
-      e12: 0
-      e13: 0
-      e20: 0
-      e21: 0
-      e22: 1
-      e23: 0
-      e30: 0
-      e31: 0
-      e32: 0
-      e33: 1
-    m_UseCullingMatrixOverride: 0
-  m_Cookie: {fileID: 0}
-  m_DrawHalo: 0
-  m_Flare: {fileID: 0}
-  m_RenderMode: 0
-  m_CullingMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_RenderingLayerMask: 1
-  m_Lightmapping: 4
-  m_LightShadowCasterMode: 0
-  m_AreaSize: {x: 1, y: 1}
-  m_BounceIntensity: 1
-  m_ColorTemperature: 6570
-  m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
-  m_UseBoundingSphereOverride: 0
-  m_UseViewFrustumForShadowCasterCull: 1
-  m_ForceVisible: 0
-  m_ShadowRadius: 0
-  m_ShadowAngle: 0
-  m_LightUnit: 1
-  m_LuxAtDistance: 1
-  m_EnableSpotReflector: 1
 --- !u!1001 &1538543493
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10466,13 +10466,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1552656399}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.02, y: -3.743, z: -1.78}
+  m_LocalRotation: {x: -0, y: -0.0007565089, z: -0, w: 0.99999976}
+  m_LocalPosition: {x: -2.12, y: -3.7429996, z: -2.1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1130080799}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0.087, z: 0}
 --- !u!1001 &1569256499
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11893,12 +11893,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 8
-  floor: -8
-  width: 1
+  ceiling: 2
+  floor: -2
+  width: 0.25
   speed: 0.4
   up: 0
-  direction: 1
+  direction: 2
 --- !u!4 &1666660759 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: dda77108af3b4c94680c3a977b746784, type: 3}
@@ -12600,6 +12600,143 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1836732129}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1843395985
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1843395989}
+  - component: {fileID: 1843395988}
+  - component: {fileID: 1843395987}
+  - component: {fileID: 1843395986}
+  m_Layer: 0
+  m_Name: Camera
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1843395986
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1843395985}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 1
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
+--- !u!81 &1843395987
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1843395985}
+  m_Enabled: 1
+--- !u!20 &1843395988
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1843395985}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 1
+  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 1000
+  field of view: 60
+  orthographic: 0
+  orthographic size: 5
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 1
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!4 &1843395989
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1843395985}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.027562845, y: -0.0103179375, z: -0.00025749195, w: -0.9995668}
+  m_LocalPosition: {x: -0.62348175, y: 1.4151043, z: 4.1740303}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1853437995 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: 910b72bdf566ccf449abb4b7f06611a2, type: 3}
@@ -12881,12 +13018,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 8
-  floor: -8
-  width: 2
+  ceiling: 2
+  floor: -2
+  width: 0.5
   speed: 0.5
   up: 0
-  direction: 1
+  direction: 2
 --- !u!4 &1870156453 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: dda77108af3b4c94680c3a977b746784, type: 3}
@@ -14247,12 +14384,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 1
-  floor: -17
-  width: 2
+  ceiling: 3
+  floor: -8
+  width: 0.7
   speed: 0.6
   up: 1
-  direction: 2
+  direction: 1
 --- !u!4 &2038677706 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: 707b01378f48c1040b4ae85e1c18403c, type: 3}
@@ -14531,12 +14668,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941b4300280a1d24db8a04c15b371cab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  ceiling: 8
-  floor: -8
-  width: 2
+  ceiling: 2
+  floor: -2
+  width: 0.5
   speed: 0.5
   up: 0
-  direction: 1
+  direction: 2
 --- !u!4 &2084240988 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8897093224900880590, guid: ca26050f35700864881401c522b4a6d0, type: 3}
@@ -14626,7 +14763,7 @@ PrefabInstance:
       addedObject: {fileID: 2109401020}
     - targetCorrespondingSourceObject: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1528757568}
+      addedObject: {fileID: 772312332}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
 --- !u!4 &2087799651 stripped
@@ -15245,3 +15382,4 @@ SceneRoots:
   - {fileID: 1939276709}
   - {fileID: 187415528}
   - {fileID: 6401102842388438780}
+  - {fileID: 1843395989}
