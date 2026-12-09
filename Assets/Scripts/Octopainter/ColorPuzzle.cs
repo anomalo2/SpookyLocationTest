@@ -289,6 +289,7 @@ public class ColorPuzzle : MonoBehaviour
 
     public IEnumerator Begin()
     {
+        musicPlayer.turnOff = true;
         start = true;
         audioSource.PlayOneShot(sound_effects[0]);
         animator.SetTrigger("Rotate");
@@ -308,6 +309,7 @@ public class ColorPuzzle : MonoBehaviour
         yield return null;  yield return new WaitWhile(() => audioSource.isPlaying);
 
         solved = true;
+        musicPlayer.turnOff = false;
         musicPlayer.SwitchTrack();
         StopAllCoroutines();
     }
