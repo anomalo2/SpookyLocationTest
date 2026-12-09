@@ -93,7 +93,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 112000000, guid: ca6156825a08f6b4991b398423e845fb, type: 2}
+  m_LightingDataAsset: {fileID: 112000000, guid: 595eff6b12a0d9f4b83feb193ad7562b, type: 2}
   m_LightingSettings: {fileID: 0}
 --- !u!196 &4
 NavMeshSettings:
@@ -38358,7 +38358,7 @@ Light:
   serializedVersion: 12
   m_Type: 1
   m_Color: {r: 0.78431374, g: 1, b: 0.8466748, a: 1}
-  m_Intensity: 1
+  m_Intensity: 0.7
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -50691,6 +50691,7 @@ GameObject:
   - component: {fileID: 543450653164484362}
   - component: {fileID: 3469287836947953839}
   - component: {fileID: 1711813856173313125}
+  - component: {fileID: 3469287836947953840}
   m_Layer: 0
   m_Name: ObservatoryWithFrame
   m_TagString: Untagged

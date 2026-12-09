@@ -35,16 +35,16 @@ Material:
     - _AlphaClip: 1
     - _AlphaToMask: 1
     - _AmbientStrength: 1
-    - _EdgeDiffuse: 0.504
-    - _EdgeDistanceAttenuation: 0.09
-    - _EdgeRim: 0.495
-    - _EdgeRimOffset: 0.649
-    - _EdgeShadowAttenuation: 0.466
+    - _EdgeDiffuse: 0.695
+    - _EdgeDistanceAttenuation: 0.853
+    - _EdgeRim: 0.552
+    - _EdgeRimOffset: 0.628
+    - _EdgeShadowAttenuation: 0.14
     - _EdgeSpecular: 0.299
     - _EdgeSpecularOffset: 0.118
     - _QueueControl: 0
     - _RimStrength: 0.88
-    - _RimThreshold: 0.704
+    - _RimThreshold: 0.385
     - _Smoothness: 0.704
     - _SpecularStrength: 1
     m_Colors:
