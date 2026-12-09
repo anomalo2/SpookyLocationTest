@@ -23,17 +23,17 @@ public class BackgroundMusic : MonoBehaviour
     {
         if (change == true)
         {
-            turnOff = false;
             
-            if (audioSource.isPlaying == false)
+            if (audioSource.isPlaying == false || turnOff == true)
             {
                 audioSource.clip = version2;
                 fade = 1;
                 audioSource.Play();
+                turnOff = false;
             }
 
         }
-        
+
         if (turnOff == true)
         {
             fade = 0;
@@ -41,7 +41,7 @@ public class BackgroundMusic : MonoBehaviour
 
         if ((fade == 0) && (audioSource.volume > 0f))
         {
-            audioSource.volume -= 0.05f;
+            audioSource.volume -= 0.025f;
 
             if (audioSource.volume <= 0f) 
             {
