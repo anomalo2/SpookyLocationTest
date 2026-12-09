@@ -1,3 +1,4 @@
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -239,11 +240,35 @@ public class ChessMoveFeedback : MonoBehaviour
     private IEnumerator ReturnPieceToOriginalPosition(
         XRGrabInteractable piece)
     {
+        if (piece == null)
+            yield break;
+
+        // NEW: Automatically retrieve the Interaction Manager
+        // if it was not assigned in the Inspector.
+        if (castlingPuzzle.interactionManager == null)
+        {
+            castlingPuzzle.interactionManager =
+                piece.interactionManager;
+
+            if (castlingPuzzle.interactionManager != null)
+            {
+                Debug.Log(
+                    "ChessMoveFeedback: Interaction Manager automatically assigned."
+                );
+            }
+        }
+
         XRInteractionManager manager =
             castlingPuzzle.interactionManager;
 
-        if (manager == null || piece == null)
+        if (manager == null)
+        {
+            Debug.LogError(
+                "ChessMoveFeedback: No XR Interaction Manager found!"
+            );
+
             yield break;
+        }
 
         XRSocketInteractor home = homeSockets[piece];
 
