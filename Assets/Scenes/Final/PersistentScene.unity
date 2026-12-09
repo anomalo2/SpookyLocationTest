@@ -1013,13 +1013,41 @@ PrefabInstance:
       propertyPath: m_Name
       value: XR Origin Final
       objectReference: {fileID: 0}
+    - target: {fileID: 1458139542510935499, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+      propertyPath: m_PhysicsTriggerInteraction
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3900940183388715342, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+      propertyPath: m_PokeGestureEnded.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_BoolArgument
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4839529660724416970, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
       propertyPath: m_Volume
       value: 0.1
       objectReference: {fileID: 0}
+    - target: {fileID: 6904116178791843046, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+      propertyPath: m_PhysicsTriggerInteraction
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8236064404429295616, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
       propertyPath: m_Volume
       value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9024202019430458071, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+      propertyPath: m_SystemGestureEnded.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_BoolArgument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9024202019430458071, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+      propertyPath: m_SystemGestureEnded.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_BoolArgument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9024202019430458071, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+      propertyPath: m_SystemGestureStarted.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_BoolArgument
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9024202019430458071, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
+      propertyPath: m_SystemGestureStarted.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_BoolArgument
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9048085827667969166, guid: 28d2eec0a91e68a41981293c01037c99, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'

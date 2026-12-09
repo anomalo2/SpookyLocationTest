@@ -39,7 +39,7 @@ public class BackgroundMusic : MonoBehaviour
 
         else if ((fade == 1) && (audioSource.volume < musicVolume))
         {
-            audioSource.volume += 0.025f;
+            audioSource.volume += 0.0125f;
         }
 
         if (change == true)
