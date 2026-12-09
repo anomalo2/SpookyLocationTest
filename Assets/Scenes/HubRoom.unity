@@ -20,11 +20,11 @@ RenderSettings:
   m_FogDensity: 0.01
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
-  m_AmbientSkyColor: {r: 0.3962264, g: 0.23587224, b: 0.16571729, a: 1}
-  m_AmbientEquatorColor: {r: 0.42138356, g: 0.27712953, b: 0.16828837, a: 1}
-  m_AmbientGroundColor: {r: 0.40251565, g: 0.21227409, b: 0.13796914, a: 1}
+  m_AmbientSkyColor: {r: 0.2830189, g: 0.08613413, b: 0.04894976, a: 1}
+  m_AmbientEquatorColor: {r: 0.20125782, g: 0.025948321, b: 0.029703202, a: 1}
+  m_AmbientGroundColor: {r: 0.27044016, g: 0.06947704, b: 0.067184776, a: 1}
   m_AmbientIntensity: 0.51
-  m_AmbientMode: 3
+  m_AmbientMode: 1
   m_SubtractiveShadowColor: {r: 0.5345911, g: 0.30040425, b: 0.13616937, a: 1}
   m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
   m_HaloStrength: 0.5
@@ -460,7 +460,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3a00023c2515936419dd825e887495f0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.44208
+      value: 1.79
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3a00023c2515936419dd825e887495f0, type: 3}
       propertyPath: m_LocalRotation.w
@@ -920,7 +920,7 @@ GameObject:
   - component: {fileID: 273875624}
   - component: {fileID: 273875623}
   m_Layer: 0
-  m_Name: Plane
+  m_Name: boardgame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -935,8 +935,8 @@ Transform:
   m_GameObject: {fileID: 273875621}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 223.33333, z: 693.75006}
-  m_LocalScale: {x: 36.666668, y: 68.74998, z: 36.666656}
+  m_LocalPosition: {x: -4, y: 189, z: 694}
+  m_LocalScale: {x: 50.000004, y: 93.74997, z: 50.000004}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 342176265}
@@ -988,7 +988,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 594cf2e8334e06845abb01f74f4f1643, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2781,7 +2781,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3a00023c2515936419dd825e887495f0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -2.55792
+      value: -2.89
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3a00023c2515936419dd825e887495f0, type: 3}
       propertyPath: m_LocalRotation.w
@@ -3986,7 +3986,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3a00023c2515936419dd825e887495f0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -2.55792
+      value: -3.07
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3a00023c2515936419dd825e887495f0, type: 3}
       propertyPath: m_LocalRotation.w
@@ -4268,7 +4268,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3a00023c2515936419dd825e887495f0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.44208
+      value: 1.91
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3a00023c2515936419dd825e887495f0, type: 3}
       propertyPath: m_LocalRotation.w

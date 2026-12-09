@@ -1,0 +1,84 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public enum Phases { New, WaxingCrescent, FirstQuater, WaxingGibbous, Full, WaningGibbous, LastQuater, WaningCresent };
+
+public class ClockPuzzle : MonoBehaviour
+{
+    [SerializeField] private AudioClip chime;
+
+    [SerializeField] private LittleHandHandler littleHand;
+    [SerializeField] private BigHandHandler bigHand;
+    private AudioSource audioSource;
+
+    private List<Phases> active_phases = new List<Phases>();
+
+    public Phases currentPhase;
+    public bool haltHands = false;
+
+    private bool solved = false;
+
+    
+    void Awake()
+    {
+        audioSource = GetComponent<AudioSource>();
+
+        haltHands = true;
+        InitializePhases();
+        SelectPhase();
+    }
+
+    //void Update() { }
+
+    void InitializePhases()
+    {
+        active_phases.Add(Phases.New);
+        active_phases.Add(Phases.WaxingCrescent);
+        active_phases.Add(Phases.FirstQuater);
+        active_phases.Add(Phases.WaxingGibbous);
+        active_phases.Add(Phases.Full);
+        active_phases.Add(Phases.WaningGibbous);
+        active_phases.Add(Phases.LastQuater);
+        active_phases.Add(Phases.WaxingCrescent);
+    }
+
+    void SelectPhase()
+    {
+        if (active_phases.Count == 8)
+        {
+            currentPhase = Phases.LastQuater;
+            active_phases.Remove(currentPhase);
+        }
+
+        else
+        {
+            int phaseIndex = UnityEngine.Random.Range(0, active_phases.Count);
+            currentPhase = active_phases[phaseIndex];
+            active_phases.Remove(currentPhase);
+        }
+
+        bigHand.Reset();
+    }
+
+    public void ReachedPhase()
+    {
+        if (active_phases.Count > 0) 
+        { 
+            StartCoroutine(NextPhase()); 
+        }
+
+        else { solved = true; }
+    }
+
+    IEnumerator NextPhase()
+    {
+        audioSource.PlayOneShot(chime);
+        yield return null;  yield return new WaitWhile(() => audioSource.isPlaying);
+
+        SelectPhase();
+    }
+
+    public bool PuzzleComplete() { return solved; }
+}
