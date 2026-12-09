@@ -2930,6 +2930,53 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2774220344278030320, guid: 47eb641ea53f2314d82a65bf3f63858f, type: 3}
   m_PrefabInstance: {fileID: 521837519}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &529666799
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 529666801}
+  - component: {fileID: 529666800}
+  m_Layer: 0
+  m_Name: MusicPlayer
+  m_TagString: Untagged
+  m_Icon: {fileID: -5938655980376293919, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &529666800
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 529666799}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 991ffb0ad81b01d4280cf17391f20449, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BackgroundMusic
+  version2: {fileID: 8300000, guid: b7694951be95c04438cbb7e3197f94c6, type: 3}
+  playable: {fileID: 1796013084}
+  musicVolume: 1
+--- !u!4 &529666801
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 529666799}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &534602645 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2774220344278030320, guid: 18f9fc018c2fbd040bfbbbdb47652071, type: 3}
@@ -12144,6 +12191,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Octopainter Animatronic
       objectReference: {fileID: 0}
+    - target: {fileID: 2949547067818575823, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
+      propertyPath: musicPlayer
+      value: 
+      objectReference: {fileID: 529666800}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12152,6 +12203,11 @@ PrefabInstance:
 --- !u!4 &1796013083 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 567547068251025227, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
+  m_PrefabInstance: {fileID: 1796013082}
+  m_PrefabAsset: {fileID: 0}
+--- !u!82 &1796013084 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 6403868073000124678, guid: 7a8f169842e02d24b88f7a9206c73581, type: 3}
   m_PrefabInstance: {fileID: 1796013082}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &1822718103 stripped
@@ -14814,3 +14870,4 @@ SceneRoots:
   - {fileID: 610684040}
   - {fileID: 1939276709}
   - {fileID: 187415528}
+  - {fileID: 529666801}

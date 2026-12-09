@@ -7,6 +7,7 @@ public enum Colors { Red, Blue, Yellow, Black, Purple, Green, Orange };
 
 public class ColorPuzzle : MonoBehaviour
 {
+    [SerializeField] BackgroundMusic musicPlayer;
 
     [SerializeField] 
     private List<AudioClip> sound_effects = new List<AudioClip>();
@@ -307,6 +308,7 @@ public class ColorPuzzle : MonoBehaviour
         yield return null;  yield return new WaitWhile(() => audioSource.isPlaying);
 
         solved = true;
+        musicPlayer.SwitchTrack();
         StopAllCoroutines();
     }
 
