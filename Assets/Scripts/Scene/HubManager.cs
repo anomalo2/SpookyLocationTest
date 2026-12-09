@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class HubManager : MonoBehaviour
 {
+    public GameObject PlayerPiece;
+
     public void LoadAquarium()
     {
         SceneController.instance
@@ -11,6 +13,7 @@ public class HubManager : MonoBehaviour
             .withOverlay()
             .WithClearUnusedAssets()
             .Perform();
+
     }
     public void LoadFossilRoom()
     {

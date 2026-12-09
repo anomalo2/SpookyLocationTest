@@ -52,7 +52,7 @@ Material:
     - _QueueControl: 0
     - _RimStrength: 8.1
     - _RimThreshold: 0.1
-    - _Smoothness: 0.784
+    - _Smoothness: 0
     - _SpecularStrength: 2.03
     - _SrcBlend: 5
     - _Surface: 1
